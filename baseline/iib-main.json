@@ -1,0 +1,2439 @@
+{
+  "environment": {
+    "pillow": "12.1.0",
+    "pillow_avif_plugin": "1.5.2",
+    "python": "3.12.4"
+  },
+  "fixture_count": 48,
+  "fixtures": {
+    "1307001-1girl,kita ikuyo, bocchi the rock!,wat-noobaiXLNAIXL_vPred10Version.png": {
+      "bytes": 2665236,
+      "format": "PNG",
+      "height": 1824,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "personal20kaatokun v7s",
+              "value": 1.0
+            },
+            {
+              "name": "personal4konya karasueretrain",
+              "value": 1.0
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "1.5",
+          "Lora hashes": "personal20/kaatokun-v7s: f1c9724353295090c6f20c05e0ba58714cfa583a7263f83474ea0505799d5f72",
+          "Model": "noobaiXLNAIXL_vPred10Version",
+          "Model hash": "f21947596bd659c317b43c655542ced54462add48083b562edcd2ac6ca70085f",
+          "Sampler": "euler_ancestral_cfg_pp",
+          "Seed": "754175981",
+          "Size-1": "832",
+          "Size-2": "1216",
+          "Source Identifier": "StableSwarmUI",
+          "Steps": "28",
+          "aspectratio": "2:3",
+          "automaticvae": "True",
+          "enablemahiron": "True",
+          "final_height": 1824,
+          "final_width": 1248,
+          "konya_karasueretrain": "258eb7805404ec1883a82200e59f3a62f3f7bbbeef698c9ecbd70e2adb8ca414",
+          "refinercontrolpercentage": "0.4",
+          "refinermethod": "PostApply",
+          "refinerupscale": "1.5",
+          "refinerupscalemethod": "model-2x-AnimeSharpV4_RCAN.safetensors",
+          "scheduler": "sgm_uniform",
+          "swarm_version": "0.9.6.0",
+          "tipobannedtags": "simple background  white background  artist name  signature  watermark  twitter username",
+          "tipodevice": "cuda",
+          "tipoformat": "<|special|>  <|characters|>  <|copyrights|>  <|artist|>   <|general|>   <|quality|>  <|meta|>  <|rating|>  (signature  watermark  simple background  artist name  dated:-1)",
+          "tipominp": "0.05",
+          "tiponllength": "long",
+          "tipoprompttype": "tags",
+          "tiposeed": "754175981",
+          "tipotaglength": "long",
+          "tipotemperature": "0.5",
+          "tipotipomodel": "KBlueLeaf/TIPO-500M-ft | TIPO-500M-ft-F16.gguf",
+          "tipotopk": "80",
+          "tipotopp": "0.95",
+          "usenegpip": "True",
+          "wildcardseed": "977771700",
+          "zeronegative": "True"
+        },
+        "pos_prompt": [
+          "1girl",
+          "kita ikuyo",
+          "bocchi the rock!",
+          "watanabe tomari",
+          "sandragh",
+          "quasarcake",
+          "konya karasue",
+          "kaatokun",
+          "solo",
+          "alternate costume",
+          "blurry",
+          "depth of field",
+          "bloom",
+          "light particles",
+          "izakaya",
+          "dark",
+          "high contrast",
+          "outdoors",
+          "night",
+          "silhouette",
+          "long sleeves",
+          "starry sky print",
+          "red hair",
+          "long bangs",
+          "green eyes",
+          "sash",
+          "kimono",
+          "blush",
+          "wide sleeves",
+          "japanese clothes",
+          "looking at viewer",
+          "obi",
+          "holding fireworks",
+          "from side",
+          "yukata",
+          "upper body",
+          "closed mouth",
+          "hands up",
+          "fireworks",
+          "one eye covered",
+          "hair over one eye",
+          "looking to the side",
+          "long hair",
+          "expressionless",
+          "signature",
+          "watermark",
+          "simple background",
+          "artist name"
+        ],
+        "raw_info": "1girl,\nkita ikuyo, bocchi the rock!,\nwatanabe tomari, sandragh, quasarcake, konya karasue, kaatokun,\n\nsolo, alternate costume, blurry, depth of field, bloom, light particles, izakaya, dark, high contrast, outdoors, night, silhouette, long sleeves, starry sky print, red hair, long bangs, green eyes, sash, kimono, blush, wide sleeves, japanese clothes, looking at viewer, obi, holding fireworks, from side, yukata, upper body, closed mouth, hands up, fireworks, one eye covered, hair over one eye, looking to the side, long hair, expressionless,\n\n(signature, watermark, simple background, artist name, dated:-1) <lora:personal20/kaatokun-v7s:1> <lora:personal4/konya_karasueretrain:1>\nNegative prompt: \nSteps: 28, Sampler: euler_ancestral_cfg_pp, CFG scale: 1.5, Seed: 754175981, Size: 832x1216, Model hash: f21947596b, Model: noobaiXLNAIXL_vPred10Version, Lora hashes: personal20/kaatokun-v7s: f1c9724353295090c6f20c05e0ba58714cfa583a7263f83474ea0505799d5f72, personal4/konya_karasueretrain: 258eb7805404ec1883a82200e59f3a62f3f7bbbeef698c9ecbd70e2adb8ca414, aspectratio: 2:3, enablemahiron: True, scheduler: sgm_uniform, zeronegative: True, usenegpip: True, refinercontrolpercentage: 0.4, refinermethod: PostApply, refinerupscale: 1.5, refinerupscalemethod: model-2x-AnimeSharpV4_RCAN.safetensors, wildcardseed: 977771700, automaticvae: True, tipoprompttype: tags, tipobannedtags: simple background  white background  artist name  signature  watermark  twitter username, tipotipomodel: KBlueLeaf/TIPO-500M-ft | TIPO-500M-ft-F16.gguf, tipoformat: <|special|>  <|characters|>  <|copyrights|>  <|artist|>   <|general|>   <|quality|>  <|meta|>  <|rating|>  (signature  watermark  simple background  artist name  dated:-1), tipotemperature: 0.5, tipotopp: 0.95, tipominp: 0.05, tipotopk: 80, tipotaglength: long, tiponllength: long, tipodevice: cuda, tiposeed: 754175981, swarm_version: 0.9.6.0, Source Identifier: StableSwarmUI",
+        "source_identifier": "StableSwarmUI"
+      },
+      "sha256": "c2d5f3d6eabfaef975c815f42f82283108484ba2f7b798c30538112e000ffa7a",
+      "width": 1248
+    },
+    "1542002-1girl,yuuka (track) (blue archive),-noobaiXLNAIXL_vPred10Version.webp": {
+      "bytes": 159666,
+      "format": "WEBP",
+      "height": 1824,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "personal37iwonu v8",
+              "value": 0.6
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "1.5",
+          "Lora hashes": "personal37/iwonu-v8: 18d2f365d5ecbed679a489fffd0faff8b26e2c4f2afba145ef87f4ded6849615",
+          "Model": "noobaiXLNAIXL_vPred10Version",
+          "Model hash": "f21947596bd659c317b43c655542ced54462add48083b562edcd2ac6ca70085f",
+          "Sampler": "euler_ancestral_cfg_pp",
+          "Seed": "1590085258",
+          "Size-1": "832",
+          "Size-2": "1216",
+          "Source Identifier": "StableSwarmUI",
+          "Steps": "28",
+          "aspectratio": "2:3",
+          "automaticvae": "True",
+          "enablemahiron": "True",
+          "final_height": 1824,
+          "final_width": 1248,
+          "refinercontrolpercentage": "0.4",
+          "refinermethod": "PostApply",
+          "refinersteps": "45",
+          "refinerupscale": "1.5",
+          "refinerupscalemethod": "pixel-lanczos",
+          "scheduler": "sgm_uniform",
+          "swarm_version": "0.9.6.3",
+          "tipobannedtags": "white background  artist name  signature  watermark  dated  happy birthday  happy new year  ",
+          "tipodevice": "cpu",
+          "tipoformat": "<|special|>  <|characters|>  <|copyrights|>  <|artist|>  myon rio  sandragh  azzz \\(7334080\\)  iwonu   <|general|>   <|quality|>  <|meta|>  <|rating|>  (signature  artist name  dated :-1)",
+          "tipominp": "0.05",
+          "tiponllength": "long",
+          "tipoprompttype": "tags",
+          "tiposeed": "1590085258",
+          "tipotaglength": "long",
+          "tipotemperature": "0.5",
+          "tipotipomodel": "KBlueLeaf/TIPO-500M-ft | TIPO-500M-ft-F16.gguf",
+          "tipotopk": "80",
+          "tipotopp": "0.95",
+          "usenegpip": "True",
+          "wildcardseed": "1590085258",
+          "zeronegative": "True"
+        },
+        "pos_prompt": [
+          "1girl",
+          "yuuka track blue archive",
+          "blue archive",
+          "myon rio",
+          "sandragh",
+          "azzz 7334080",
+          "iwonu",
+          "solo",
+          "dutch angle",
+          "highway",
+          "cloudy sky",
+          "sidelocks",
+          "ponytail",
+          "water bottle",
+          "long sleeves",
+          "blue sky",
+          "open clothes",
+          "holding",
+          "id card",
+          "star symbol",
+          "parted bangs",
+          "blue hair",
+          "outdoors",
+          "bottle",
+          "blush",
+          "looking afar",
+          "large breasts",
+          "from below",
+          "cloud",
+          "gym uniform",
+          "lanyard",
+          "halo",
+          "black shirt",
+          "holding bottle",
+          "upper body",
+          "sweatdrop",
+          "sky",
+          "looking ahead",
+          "open jacket",
+          "jacket partially removed",
+          "mechanical halo",
+          "jacket",
+          "shirt",
+          "day",
+          "blue eyes",
+          "official alternate costume",
+          "long hair",
+          "breasts",
+          "open mouth",
+          "general",
+          "signature",
+          "artist name",
+          "dated"
+        ],
+        "raw_info": "1girl,\nyuuka \\(track\\) \\(blue archive\\), blue archive,\nmyon rio, sandragh, azzz \\(7334080\\), iwonu,\n\nsolo, dutch angle, highway, cloudy sky, sidelocks, ponytail, water bottle, long sleeves, blue sky, open clothes, holding, id card, star \\(symbol\\), parted bangs, blue hair, outdoors, bottle, blush, looking afar, large breasts, from below, cloud, gym uniform, lanyard, halo, black shirt, holding bottle, upper body, sweatdrop, sky, looking ahead, open jacket, jacket partially removed, mechanical halo, jacket, shirt, day, blue eyes, official alternate costume, long hair, breasts, open mouth,\n\ngeneral,\n(signature, artist name, dated,:-1) <lora:personal37/iwonu-v8:0.6>\nNegative prompt: worst quality, low quality, bad quality, lowres, signature, artist name, dated, watermark\nSteps: 28, Sampler: euler_ancestral_cfg_pp, CFG scale: 1.5, Seed: 1590085258, Size: 832x1216, Model hash: f21947596b, Model: noobaiXLNAIXL_vPred10Version, Lora hashes: personal37/iwonu-v8: 18d2f365d5ecbed679a489fffd0faff8b26e2c4f2afba145ef87f4ded6849615, aspectratio: 2:3, scheduler: sgm_uniform, zeronegative: True, enablemahiron: True, usenegpip: True, refinercontrolpercentage: 0.4, refinermethod: PostApply, refinerupscale: 1.5, refinerupscalemethod: pixel-lanczos, automaticvae: True, refinersteps: 45, tipoprompttype: tags, tipobannedtags: white background  artist name  signature  watermark  dated  happy birthday  happy new year  , tipotipomodel: KBlueLeaf/TIPO-500M-ft | TIPO-500M-ft-F16.gguf, tipoformat: <|special|>  <|characters|>  <|copyrights|>  <|artist|>  myon rio  sandragh  azzz \\(7334080\\)  iwonu   <|general|>   <|quality|>  <|meta|>  <|rating|>  (signature  artist name  dated :-1), tipotemperature: 0.5, tipotopp: 0.95, tipominp: 0.05, tipotopk: 80, tipotaglength: long, tiponllength: long, tipodevice: cpu, wildcardseed: 1590085258, tiposeed: 1590085258, swarm_version: 0.9.6.3, Source Identifier: StableSwarmUI",
+        "source_identifier": "StableSwarmUI"
+      },
+      "sha256": "f5db5126662e17f1eefbd1149a654ffea69f217223a0f44da581cbd8e5a7bb8b",
+      "width": 1248
+    },
+    "1945001-1girl,peachimari, konya karasue,oyam-noobaiXLNAIXL_vPred10Version.jpg": {
+      "bytes": 165322,
+      "format": "JPEG",
+      "height": 1248,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "personal16konya karasue v7e",
+              "value": 1.0
+            },
+            {
+              "name": "personal19peachimari v7s",
+              "value": 1.0
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "1.5",
+          "Lora hashes": "personal16/konya_karasue-v7e: 92eaaa9681586e788d1c356752be38a80258b9802c14f681b66c4bd37aafc89c",
+          "Model": "noobaiXLNAIXL_vPred10Version",
+          "Model hash": "f21947596bd659c317b43c655542ced54462add48083b562edcd2ac6ca70085f",
+          "Sampler": "euler_ancestral_cfg_pp",
+          "Seed": "2068607156",
+          "Size-1": "1216",
+          "Size-2": "832",
+          "Source Identifier": "StableSwarmUI",
+          "Steps": "28",
+          "aspectratio": "3:2",
+          "automaticvae": "True",
+          "enablemahiron": "True",
+          "final_height": 1248,
+          "final_width": 1824,
+          "nopreviews": "True",
+          "refinercontrolpercentage": "0.4",
+          "refinermethod": "PostApply",
+          "refinerupscale": "1.5",
+          "refinerupscalemethod": "model-RealESRGAN_x4plus_anime_6B.pth",
+          "scheduler": "beta",
+          "swarm_version": "0.9.6.0",
+          "tipobannedtags": "simple background  white background  artist name  signature  watermark  dated  happy birthday",
+          "tipodevice": "cpu",
+          "tipoformat": "<|special|>  <|characters|>  <|copyrights|>  <|artist|>  peachimari  konya karasue   <|general|>   <|quality|>  <|meta|>  <|rating|>  (signature  watermark  simple background  artist name  dated:-1)",
+          "tipominp": "0.05",
+          "tiponllength": "long",
+          "tipoprompttype": "tags",
+          "tiposeed": "2068607156",
+          "tipotaglength": "long",
+          "tipotemperature": "0.5",
+          "tipotipomodel": "KBlueLeaf/TIPO-500M",
+          "tipotopk": "80",
+          "tipotopp": "0.95",
+          "usenegpip": "True",
+          "v7s": "35cc550b63026844895083304a1d5696b9f0c33235927ad372a94032d1a15e4c",
+          "zeronegative": "True"
+        },
+        "pos_prompt": [
+          "1girl",
+          "peachimari",
+          "konya karasue",
+          "oyama mahiro @ @",
+          "nervous",
+          "after image",
+          "shaking",
+          "cat ears",
+          "shirt",
+          "neet",
+          "upper body",
+          "simple background",
+          "pov hands",
+          "clothes writing",
+          "nose blush",
+          "holding another's arm",
+          "short sleeves",
+          "sweatdrop",
+          "embarrassed",
+          "animal ears",
+          "animal ear fluff",
+          "pink hair",
+          "t shirt",
+          "out of frame",
+          "open mouth",
+          "solo focus",
+          "headpat",
+          "hand on own face",
+          "collarbone",
+          "looking at viewer",
+          "white shirt",
+          "red eyes",
+          "flying sweatdrops",
+          "wavy mouth",
+          "blush",
+          "pov",
+          "long hair",
+          "ahoge",
+          "general",
+          "signature",
+          "watermark",
+          "artist name"
+        ],
+        "raw_info": "1girl,\n\npeachimari, konya karasue,\n\noyama mahiro @ @, nervous, after image, shaking, cat ears, shirt, neet, upper body, simple background, pov hands, clothes writing, nose blush, holding another's arm, short sleeves, sweatdrop, embarrassed, animal ears, animal ear fluff, pink hair, t-shirt, out of frame, open mouth, solo focus, headpat, hand on own face, collarbone, looking at viewer, white shirt, red eyes, flying sweatdrops, wavy mouth, blush, pov, long hair, ahoge,\n\ngeneral,\n(signature, watermark, simple background, artist name, dated:-1) <lora:personal16/konya_karasue-v7e:1> <lora:personal19/peachimari-v7s:1>\nNegative prompt: \nSteps: 28, Sampler: euler_ancestral_cfg_pp, CFG scale: 1.5, Seed: 2068607156, Size: 1216x832, Model hash: f21947596b, Model: noobaiXLNAIXL_vPred10Version, Lora hashes: personal16/konya_karasue-v7e: 92eaaa9681586e788d1c356752be38a80258b9802c14f681b66c4bd37aafc89c, personal19/peachimari-v7s: 35cc550b63026844895083304a1d5696b9f0c33235927ad372a94032d1a15e4c, aspectratio: 3:2, enablemahiron: True, scheduler: beta, zeronegative: True, usenegpip: True, refinercontrolpercentage: 0.4, refinermethod: PostApply, refinerupscale: 1.5, refinerupscalemethod: model-RealESRGAN_x4plus_anime_6B.pth, nopreviews: True, automaticvae: True, tipoprompttype: tags, tipobannedtags: simple background  white background  artist name  signature  watermark  dated  happy birthday, tipotipomodel: KBlueLeaf/TIPO-500M, tipoformat: <|special|>  <|characters|>  <|copyrights|>  <|artist|>  peachimari  konya karasue   <|general|>   <|quality|>  <|meta|>  <|rating|>  (signature  watermark  simple background  artist name  dated:-1), tipotemperature: 0.5, tipotopp: 0.95, tipominp: 0.05, tipotopk: 80, tipotaglength: long, tiponllength: long, tiposeed: 2068607156, tipodevice: cpu, swarm_version: 0.9.6.0, Source Identifier: StableSwarmUI",
+        "source_identifier": "StableSwarmUI"
+      },
+      "sha256": "af043329267f224caadb0adfd96f28caa486b0ad33b66d825104d4f89846f0bc",
+      "width": 1824
+    },
+    "2024-06-15/00001-1391499436.avif": {
+      "bytes": 122454,
+      "format": "AVIF",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "sylvia",
+              "value": 0.7
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "7",
+          "Denoising strength": "0.7",
+          "Downcast alphas_cumprod": "True",
+          "Hires upscale": "2",
+          "Hires upscaler": "Latent",
+          "Lora hashes": "sylvia: 7b012cce855e",
+          "Model": "Counterfeit-V2.5",
+          "Model hash": "bd83b90a2e",
+          "Sampler": "UniPC",
+          "Schedule type": "Automatic",
+          "Seed": "1391499436",
+          "Size-1": "384",
+          "Size-2": "512",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "20",
+          "TI hashes": "EasyNegative: 66a7279a88dd",
+          "VAE": "Counterfeit-V2.5.vae.pt",
+          "VAE hash": "f921fb3f29",
+          "Version": "v1.9.4",
+          "final_height": 1024,
+          "final_width": 768
+        },
+        "pos_prompt": [
+          "masterpiece",
+          "best quality",
+          "1girl",
+          "dakimakura",
+          "dress",
+          "white dress",
+          "lace",
+          "lace trimmed gloves",
+          "lace trimmed hairband",
+          "cross laced clothes",
+          "lace legwear",
+          "lace trimmed skirt",
+          "lace trimmed bow",
+          "lace gloves",
+          "lace trimmed bra",
+          "wedding dress",
+          "blonde hair",
+          "breasts",
+          "green eyes",
+          "hair ornament",
+          "hair rings",
+          "long hair",
+          "looking at viewer",
+          "medium breasts",
+          "smile",
+          "solo",
+          "large breasts",
+          "heart hands",
+          "blush",
+          "collarbone",
+          "flower",
+          "lying",
+          "on back",
+          "tatami",
+          "no shoes"
+        ],
+        "raw_info": "((masterpiece, best quality)),1girl,<lora:sylvia:0.7>,((dakimakura)),dress,white dress,lace,lace-trimmed gloves,,lace-trimmed hairband,,cross-laced clothes,,lace legwear,,lace-trimmed skirt,,lace-trimmed bow,,lace gloves,,lace-trimmed bra,,wedding dress, ,blonde_hair, breasts,  green_eyes, hair_ornament, hair_rings, long_hair,, looking_at_viewer, medium_breasts, smile, solo, ((blonde_hair)), breasts, ,hair ornament, green_eyes, hair_ornament, looking_at_viewer, large_breasts,heart hands,     blush, breasts, collarbone, flower,  lying, medium_breasts, on_back, solo,tatami,no shoes, (masterpiece, best quality),\nNegative prompt: EasyNegative, (worst quality, low quality:1.3), (low quality, worst quality:1.4),multiple breasts, (mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2) , black-white, bad anatomy, liquid body, liquid tongue, disfigured, malformed, mutated, anatomical nonsense, text font ui, error, malformed hands, long neck, blurred, lowers, lowres, bad anatomy, bad proportions, bad shadow, uncoordinated body, unnatural body, fused breasts, bad breasts, huge breasts, poorly drawn breasts, extra breasts, liquid breasts, heavy breasts, missing breasts, huge haunch, huge thighs, huge calf, bad hands, fused hand, missing hand, disappearing arms, disappearing thigh, disappearing calf, disappearing legs, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, missing animal ears, text, ui, error, missing fingers, missing limb, fused fingers, one hand with more than 5 fingers, one hand with less than 5 fingers, one hand with more than 5 digit, one hand with less than 5 digit, extra digit, fewer digits, fused digit, missing digit, bad digit, liquid digit, colorful tongue, black tongue, cropped, watermark, username, blurry, JPEG artifacts, signature, 3D, 3D game, 3D game scene, 3D character, malformed feet, extra feet, bad feet, poorly drawn feet, fused feet, missing feet, extra shoes, bad shoes, fused shoes, more than two shoes, poorly drawn shoes, bad gloves, poorly drawn gloves, fused gloves, bad cum, poorly drawn cum, fused cum, bad hairs, poorly drawn hairs, fused hairs, big muscles, ugly, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, malformed limbs, more than 2 nipples,\nSteps: 20, Sampler: UniPC, Schedule type: Automatic, CFG scale: 7, Seed: 1391499436, Size: 384x512, Model hash: bd83b90a2e, Model: Counterfeit-V2.5, VAE hash: f921fb3f29, VAE: Counterfeit-V2.5.vae.pt, Denoising strength: 0.7, Hires upscale: 2, Hires upscaler: Latent, Lora hashes: \"sylvia: 7b012cce855e\", TI hashes: \"EasyNegative: 66a7279a88dd\", Downcast alphas_cumprod: True, Version: v1.9.4, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "3c4ec475567daf9a953883b19d937394fffa29d68172acb4b6be77adebea767e",
+      "width": 768
+    },
+    "2024-06-15/00002-4035458882.avif": {
+      "bytes": 31533,
+      "format": "AVIF",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "sylvia",
+              "value": 0.7
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "7",
+          "Denoising strength": "0.7",
+          "Downcast alphas_cumprod": "True",
+          "Hires upscale": "2",
+          "Hires upscaler": "Latent",
+          "Lora hashes": "sylvia: 7b012cce855e",
+          "Model": "Counterfeit-V2.5",
+          "Model hash": "bd83b90a2e",
+          "Sampler": "LCM",
+          "Schedule type": "Automatic",
+          "Seed": "4035458882",
+          "Size-1": "384",
+          "Size-2": "512",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "20",
+          "VAE": "Counterfeit-V2.5.vae.pt",
+          "VAE hash": "f921fb3f29",
+          "Version": "v1.9.4",
+          "final_height": 1024,
+          "final_width": 768
+        },
+        "pos_prompt": [
+          "masterpiece",
+          "best quality",
+          "1girl",
+          "dakimakura",
+          "dress",
+          "white dress",
+          "lace",
+          "lace trimmed gloves",
+          "lace trimmed hairband",
+          "cross laced clothes",
+          "lace legwear",
+          "lace trimmed skirt",
+          "lace trimmed bow",
+          "lace gloves",
+          "lace trimmed bra",
+          "wedding dress",
+          "blonde hair",
+          "breasts",
+          "green eyes",
+          "hair ornament",
+          "hair rings",
+          "long hair",
+          "looking at viewer",
+          "medium breasts",
+          "smile",
+          "solo",
+          "large breasts",
+          "heart hands",
+          "blush",
+          "collarbone",
+          "flower",
+          "lying",
+          "on back",
+          "tatami",
+          "no shoes"
+        ],
+        "raw_info": "((masterpiece, best quality)),1girl,<lora:sylvia:0.7>,((dakimakura)),dress,white dress,lace,lace-trimmed gloves,,lace-trimmed hairband,,cross-laced clothes,,lace legwear,,lace-trimmed skirt,,lace-trimmed bow,,lace gloves,,lace-trimmed bra,,wedding dress, ,blonde_hair, breasts,  green_eyes, hair_ornament, hair_rings, long_hair,, looking_at_viewer, medium_breasts, smile, solo, ((blonde_hair)), breasts, ,hair ornament, green_eyes, hair_ornament, looking_at_viewer, large_breasts,heart hands,     blush, breasts, collarbone, flower,  lying, medium_breasts, on_back, solo,tatami,no shoes, (masterpiece, best quality),\nNegative prompt: EasyNegative, (worst quality, low quality:1.3), (low quality, worst quality:1.4),multiple breasts, (mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2) , black-white, bad anatomy, liquid body, liquid tongue, disfigured, malformed, mutated, anatomical nonsense, text font ui, error, malformed hands, long neck, blurred, lowers, lowres, bad anatomy, bad proportions, bad shadow, uncoordinated body, unnatural body, fused breasts, bad breasts, huge breasts, poorly drawn breasts, extra breasts, liquid breasts, heavy breasts, missing breasts, huge haunch, huge thighs, huge calf, bad hands, fused hand, missing hand, disappearing arms, disappearing thigh, disappearing calf, disappearing legs, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, missing animal ears, text, ui, error, missing fingers, missing limb, fused fingers, one hand with more than 5 fingers, one hand with less than 5 fingers, one hand with more than 5 digit, one hand with less than 5 digit, extra digit, fewer digits, fused digit, missing digit, bad digit, liquid digit, colorful tongue, black tongue, cropped, watermark, username, blurry, JPEG artifacts, signature, 3D, 3D game, 3D game scene, 3D character, malformed feet, extra feet, bad feet, poorly drawn feet, fused feet, missing feet, extra shoes, bad shoes, fused shoes, more than two shoes, poorly drawn shoes, bad gloves, poorly drawn gloves, fused gloves, bad cum, poorly drawn cum, fused cum, bad hairs, poorly drawn hairs, fused hairs, big muscles, ugly, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, malformed limbs, more than 2 nipples,\nSteps: 20, Sampler: LCM, Schedule type: Automatic, CFG scale: 7, Seed: 4035458882, Size: 384x512, Model hash: bd83b90a2e, Model: Counterfeit-V2.5, VAE hash: f921fb3f29, VAE: Counterfeit-V2.5.vae.pt, Denoising strength: 0.7, Hires upscale: 2, Hires upscaler: Latent, Lora hashes: \"sylvia: 7b012cce855e\", Downcast alphas_cumprod: True, Version: v1.9.4, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "2c51644e5f385809d0f5049af82135a4e432f0557e076762bef29fe2cadab253",
+      "width": 768
+    },
+    "2024-06-15/00003-376767880.avif": {
+      "bytes": 79329,
+      "format": "AVIF",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "sylvia",
+              "value": 0.7
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "7",
+          "Denoising strength": "0.7",
+          "Downcast alphas_cumprod": "True",
+          "Hires upscale": "2",
+          "Hires upscaler": "Latent",
+          "Lora hashes": "sylvia: 7b012cce855e",
+          "Model": "Counterfeit-V2.5",
+          "Model hash": "bd83b90a2e",
+          "Sampler": "DPM fast",
+          "Schedule type": "Automatic",
+          "Seed": "376767880",
+          "Size-1": "384",
+          "Size-2": "512",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "20",
+          "VAE": "Counterfeit-V2.5.vae.pt",
+          "VAE hash": "f921fb3f29",
+          "Version": "v1.9.4",
+          "final_height": 1024,
+          "final_width": 768
+        },
+        "pos_prompt": [
+          "masterpiece",
+          "best quality",
+          "1girl",
+          "dakimakura",
+          "dress",
+          "white dress",
+          "lace",
+          "lace trimmed gloves",
+          "lace trimmed hairband",
+          "cross laced clothes",
+          "lace legwear",
+          "lace trimmed skirt",
+          "lace trimmed bow",
+          "lace gloves",
+          "lace trimmed bra",
+          "wedding dress",
+          "blonde hair",
+          "breasts",
+          "green eyes",
+          "hair ornament",
+          "hair rings",
+          "long hair",
+          "looking at viewer",
+          "medium breasts",
+          "smile",
+          "solo",
+          "large breasts",
+          "heart hands",
+          "blush",
+          "collarbone",
+          "flower",
+          "lying",
+          "on back",
+          "tatami",
+          "no shoes"
+        ],
+        "raw_info": "((masterpiece, best quality)),1girl,<lora:sylvia:0.7>,((dakimakura)),dress,white dress,lace,lace-trimmed gloves,,lace-trimmed hairband,,cross-laced clothes,,lace legwear,,lace-trimmed skirt,,lace-trimmed bow,,lace gloves,,lace-trimmed bra,,wedding dress, ,blonde_hair, breasts,  green_eyes, hair_ornament, hair_rings, long_hair,, looking_at_viewer, medium_breasts, smile, solo, ((blonde_hair)), breasts, ,hair ornament, green_eyes, hair_ornament, looking_at_viewer, large_breasts,heart hands,     blush, breasts, collarbone, flower,  lying, medium_breasts, on_back, solo,tatami,no shoes, (masterpiece, best quality),\nNegative prompt: EasyNegative, (worst quality, low quality:1.3), (low quality, worst quality:1.4),multiple breasts, (mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2) , black-white, bad anatomy, liquid body, liquid tongue, disfigured, malformed, mutated, anatomical nonsense, text font ui, error, malformed hands, long neck, blurred, lowers, lowres, bad anatomy, bad proportions, bad shadow, uncoordinated body, unnatural body, fused breasts, bad breasts, huge breasts, poorly drawn breasts, extra breasts, liquid breasts, heavy breasts, missing breasts, huge haunch, huge thighs, huge calf, bad hands, fused hand, missing hand, disappearing arms, disappearing thigh, disappearing calf, disappearing legs, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, missing animal ears, text, ui, error, missing fingers, missing limb, fused fingers, one hand with more than 5 fingers, one hand with less than 5 fingers, one hand with more than 5 digit, one hand with less than 5 digit, extra digit, fewer digits, fused digit, missing digit, bad digit, liquid digit, colorful tongue, black tongue, cropped, watermark, username, blurry, JPEG artifacts, signature, 3D, 3D game, 3D game scene, 3D character, malformed feet, extra feet, bad feet, poorly drawn feet, fused feet, missing feet, extra shoes, bad shoes, fused shoes, more than two shoes, poorly drawn shoes, bad gloves, poorly drawn gloves, fused gloves, bad cum, poorly drawn cum, fused cum, bad hairs, poorly drawn hairs, fused hairs, big muscles, ugly, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, malformed limbs, more than 2 nipples,\nSteps: 20, Sampler: DPM fast, Schedule type: Automatic, CFG scale: 7, Seed: 376767880, Size: 384x512, Model hash: bd83b90a2e, Model: Counterfeit-V2.5, VAE hash: f921fb3f29, VAE: Counterfeit-V2.5.vae.pt, Denoising strength: 0.7, Hires upscale: 2, Hires upscaler: Latent, Lora hashes: \"sylvia: 7b012cce855e\", Downcast alphas_cumprod: True, Version: v1.9.4, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "d026023a496938fd1266ea868fe1be07fb23e98ba65659a76ab913d588ad39d0",
+      "width": 768
+    },
+    "2024-06-15/00004-2511878896.avif": {
+      "bytes": 136745,
+      "format": "AVIF",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "sylvia",
+              "value": 0.7
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "7",
+          "Denoising strength": "0.7",
+          "Downcast alphas_cumprod": "True",
+          "Hires upscale": "2",
+          "Hires upscaler": "Latent",
+          "Lora hashes": "sylvia: 7b012cce855e",
+          "Model": "Counterfeit-V2.5",
+          "Model hash": "bd83b90a2e",
+          "Sampler": "UniPC",
+          "Schedule type": "Automatic",
+          "Seed": "2511878896",
+          "Size-1": "384",
+          "Size-2": "512",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "20",
+          "VAE": "Counterfeit-V2.5.vae.pt",
+          "VAE hash": "f921fb3f29",
+          "Version": "v1.9.4",
+          "final_height": 1024,
+          "final_width": 768
+        },
+        "pos_prompt": [
+          "masterpiece",
+          "best quality",
+          "1girl",
+          "dakimakura",
+          "dress",
+          "white dress",
+          "lace",
+          "lace trimmed gloves",
+          "lace trimmed hairband",
+          "cross laced clothes",
+          "lace legwear",
+          "lace trimmed skirt",
+          "lace trimmed bow",
+          "lace gloves",
+          "lace trimmed bra",
+          "wedding dress",
+          "blonde hair",
+          "breasts",
+          "green eyes",
+          "hair ornament",
+          "hair rings",
+          "long hair",
+          "looking at viewer",
+          "medium breasts",
+          "smile",
+          "solo",
+          "large breasts",
+          "heart hands",
+          "blush",
+          "collarbone",
+          "flower",
+          "lying",
+          "on back",
+          "tatami",
+          "no shoes"
+        ],
+        "raw_info": "((masterpiece, best quality)),1girl,<lora:sylvia:0.7>,((dakimakura)),dress,white dress,lace,lace-trimmed gloves,,lace-trimmed hairband,,cross-laced clothes,,lace legwear,,lace-trimmed skirt,,lace-trimmed bow,,lace gloves,,lace-trimmed bra,,wedding dress, ,blonde_hair, breasts,  green_eyes, hair_ornament, hair_rings, long_hair,, looking_at_viewer, medium_breasts, smile, solo, ((blonde_hair)), breasts, ,hair ornament, green_eyes, hair_ornament, looking_at_viewer, large_breasts,heart hands,     blush, breasts, collarbone, flower,  lying, medium_breasts, on_back, solo,tatami,no shoes, (masterpiece, best quality),\nNegative prompt: EasyNegative, (worst quality, low quality:1.3), (low quality, worst quality:1.4),multiple breasts, (mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2) , black-white, bad anatomy, liquid body, liquid tongue, disfigured, malformed, mutated, anatomical nonsense, text font ui, error, malformed hands, long neck, blurred, lowers, lowres, bad anatomy, bad proportions, bad shadow, uncoordinated body, unnatural body, fused breasts, bad breasts, huge breasts, poorly drawn breasts, extra breasts, liquid breasts, heavy breasts, missing breasts, huge haunch, huge thighs, huge calf, bad hands, fused hand, missing hand, disappearing arms, disappearing thigh, disappearing calf, disappearing legs, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, missing animal ears, text, ui, error, missing fingers, missing limb, fused fingers, one hand with more than 5 fingers, one hand with less than 5 fingers, one hand with more than 5 digit, one hand with less than 5 digit, extra digit, fewer digits, fused digit, missing digit, bad digit, liquid digit, colorful tongue, black tongue, cropped, watermark, username, blurry, JPEG artifacts, signature, 3D, 3D game, 3D game scene, 3D character, malformed feet, extra feet, bad feet, poorly drawn feet, fused feet, missing feet, extra shoes, bad shoes, fused shoes, more than two shoes, poorly drawn shoes, bad gloves, poorly drawn gloves, fused gloves, bad cum, poorly drawn cum, fused cum, bad hairs, poorly drawn hairs, fused hairs, big muscles, ugly, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, malformed limbs, more than 2 nipples,\nSteps: 20, Sampler: UniPC, Schedule type: Automatic, CFG scale: 7, Seed: 2511878896, Size: 384x512, Model hash: bd83b90a2e, Model: Counterfeit-V2.5, VAE hash: f921fb3f29, VAE: Counterfeit-V2.5.vae.pt, Denoising strength: 0.7, Hires upscale: 2, Hires upscaler: Latent, Lora hashes: \"sylvia: 7b012cce855e\", Downcast alphas_cumprod: True, Version: v1.9.4, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "72999c8f05c7fbd05dc555bfd81fb1e4a862a80981432132821c3518e656aac5",
+      "width": 768
+    },
+    "2024-06-15/00005-1920090345.avif": {
+      "bytes": 114549,
+      "format": "AVIF",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "sylvia",
+              "value": 0.7
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "7",
+          "Denoising strength": "0.7",
+          "Downcast alphas_cumprod": "True",
+          "Hires upscale": "2",
+          "Hires upscaler": "Latent",
+          "Lora hashes": "sylvia: 7b012cce855e",
+          "Model": "Counterfeit-V2.5",
+          "Model hash": "bd83b90a2e",
+          "Sampler": "UniPC",
+          "Schedule type": "Automatic",
+          "Seed": "1920090345",
+          "Size-1": "384",
+          "Size-2": "512",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "20",
+          "VAE": "Counterfeit-V2.5.vae.pt",
+          "VAE hash": "f921fb3f29",
+          "Version": "v1.9.4",
+          "final_height": 1024,
+          "final_width": 768
+        },
+        "pos_prompt": [
+          "masterpiece",
+          "best quality",
+          "1girl",
+          "dakimakura",
+          "dress",
+          "white dress",
+          "lace",
+          "lace trimmed gloves",
+          "lace trimmed hairband",
+          "cross laced clothes",
+          "lace legwear",
+          "lace trimmed skirt",
+          "lace trimmed bow",
+          "lace gloves",
+          "lace trimmed bra",
+          "wedding dress",
+          "blonde hair",
+          "breasts",
+          "green eyes",
+          "hair ornament",
+          "hair rings",
+          "long hair",
+          "looking at viewer",
+          "medium breasts",
+          "smile",
+          "solo",
+          "large breasts",
+          "heart hands",
+          "blush",
+          "collarbone",
+          "flower",
+          "lying",
+          "on back",
+          "tatami",
+          "no shoes"
+        ],
+        "raw_info": "((masterpiece, best quality)),1girl,<lora:sylvia:0.7>,((dakimakura)),dress,white dress,lace,lace-trimmed gloves,,lace-trimmed hairband,,cross-laced clothes,,lace legwear,,lace-trimmed skirt,,lace-trimmed bow,,lace gloves,,lace-trimmed bra,,wedding dress, ,blonde_hair, breasts,  green_eyes, hair_ornament, hair_rings, long_hair,, looking_at_viewer, medium_breasts, smile, solo, ((blonde_hair)), breasts, ,hair ornament, green_eyes, hair_ornament, looking_at_viewer, large_breasts,heart hands,     blush, breasts, collarbone, flower,  lying, medium_breasts, on_back, solo,tatami,no shoes, (masterpiece, best quality),\nNegative prompt: EasyNegative, (worst quality, low quality:1.3), (low quality, worst quality:1.4),multiple breasts, (mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2) , black-white, bad anatomy, liquid body, liquid tongue, disfigured, malformed, mutated, anatomical nonsense, text font ui, error, malformed hands, long neck, blurred, lowers, lowres, bad anatomy, bad proportions, bad shadow, uncoordinated body, unnatural body, fused breasts, bad breasts, huge breasts, poorly drawn breasts, extra breasts, liquid breasts, heavy breasts, missing breasts, huge haunch, huge thighs, huge calf, bad hands, fused hand, missing hand, disappearing arms, disappearing thigh, disappearing calf, disappearing legs, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, missing animal ears, text, ui, error, missing fingers, missing limb, fused fingers, one hand with more than 5 fingers, one hand with less than 5 fingers, one hand with more than 5 digit, one hand with less than 5 digit, extra digit, fewer digits, fused digit, missing digit, bad digit, liquid digit, colorful tongue, black tongue, cropped, watermark, username, blurry, JPEG artifacts, signature, 3D, 3D game, 3D game scene, 3D character, malformed feet, extra feet, bad feet, poorly drawn feet, fused feet, missing feet, extra shoes, bad shoes, fused shoes, more than two shoes, poorly drawn shoes, bad gloves, poorly drawn gloves, fused gloves, bad cum, poorly drawn cum, fused cum, bad hairs, poorly drawn hairs, fused hairs, big muscles, ugly, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, malformed limbs, more than 2 nipples,\nSteps: 20, Sampler: UniPC, Schedule type: Automatic, CFG scale: 7, Seed: 1920090345, Size: 384x512, Model hash: bd83b90a2e, Model: Counterfeit-V2.5, VAE hash: f921fb3f29, VAE: Counterfeit-V2.5.vae.pt, Denoising strength: 0.7, Hires upscale: 2, Hires upscaler: Latent, Lora hashes: \"sylvia: 7b012cce855e\", Downcast alphas_cumprod: True, Version: v1.9.4, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "b2217bff4b2ff6b29b58f5eff0cf9909667477dcc86e55baf7bbf341dfcfd52a",
+      "width": 768
+    },
+    "296432327-ba31c8bf-e886-46e2-b3c9-db1308264ec5.png": {
+      "bytes": 1548812,
+      "format": "PNG",
+      "height": 1536,
+      "result": {
+        "extra": {},
+        "meta": {
+          "Source Identifier": "NovelAI",
+          "Steps": "28",
+          "cfg_rescale": "0.0",
+          "controlnet_model": "None",
+          "controlnet_strength": "1.0",
+          "dynamic_thresholding": "False",
+          "dynamic_thresholding_mimic_scale": "10.0",
+          "dynamic_thresholding_percentile": "0.999",
+          "final_height": 1536,
+          "final_width": 1024,
+          "height": "1536",
+          "hide_debug_overlay": "False",
+          "legacy_v3_extend": "False",
+          "lora_clip_weights": "None",
+          "lora_unet_weights": "None",
+          "n_samples": "1",
+          "noise_schedule": "native",
+          "request_type": "PromptGenerateRequest",
+          "sampler": "k_dpmpp_2s_ancestral",
+          "scale": "5.0",
+          "seed": "897781706",
+          "signed_hash": "55jw8UbZYPlvbjPqgJ1rmPWq9EhkXbbEpRq7fJfDPcrHNXcdnfozfZ8WT4kSRkHeXOoZo3hQVzCURQ/oz1l8Cw==",
+          "skip_cfg_below_sigma": "0.0",
+          "sm": "True",
+          "sm_dyn": "False",
+          "steps": "28",
+          "uc": "lowres  {{bad}}  error  fewer  extra  missing  {worst quality}  jpeg artifacts  {bad quality}  normal quality  watermark  unfinished  displeasing  chromatic aberration  signature  extra digits  artistic error  username  scan  [abstract]  {futanari}  mature female  censored  fat  dog  horse  cum pool  female pubic hair  moblie phone",
+          "uncond_scale": "1.0",
+          "width": "1024"
+        },
+        "pos_prompt": [
+          "1girl",
+          "manhattan cafe umamusume",
+          "horse tail",
+          "artist",
+          "incoming kiss",
+          "closed eyes",
+          "v arms",
+          "best quality",
+          "amazing quality",
+          "very aesthetic",
+          "absurdres"
+        ],
+        "raw_info": "1girl, manhattan cafe {{umamusume}}, horse tail, artist:lunch {{shin new}}, incoming kiss, closed eyes, v arms, best quality, amazing quality, very aesthetic, absurdres\nSteps: 28, Source Identifier: NovelAI, steps: 28, height: 1536, width: 1024, scale: 5.0, uncond_scale: 1.0, cfg_rescale: 0.0, seed: 897781706, n_samples: 1, hide_debug_overlay: False, noise_schedule: native, legacy_v3_extend: False, sampler: k_dpmpp_2s_ancestral, controlnet_strength: 1.0, controlnet_model: None, dynamic_thresholding: False, dynamic_thresholding_percentile: 0.999, dynamic_thresholding_mimic_scale: 10.0, sm: True, sm_dyn: False, skip_cfg_below_sigma: 0.0, lora_unet_weights: None, lora_clip_weights: None, uc: lowres  {{bad}}  error  fewer  extra  missing  {worst quality}  jpeg artifacts  {bad quality}  normal quality  watermark  unfinished  displeasing  chromatic aberration  signature  extra digits  artistic error  username  scan  [abstract]  {futanari}  mature female  censored  fat  dog  horse  cum pool  female pubic hair  moblie phone, request_type: PromptGenerateRequest, signed_hash: 55jw8UbZYPlvbjPqgJ1rmPWq9EhkXbbEpRq7fJfDPcrHNXcdnfozfZ8WT4kSRkHeXOoZo3hQVzCURQ/oz1l8Cw==",
+        "source_identifier": "NovelAI"
+      },
+      "sha256": "26fbb23605f18b4054b38ef87552cc96f7db9cf5f3d8cb15e55aa5f5268539d6",
+      "width": 1024
+    },
+    "298250369-fd8372db-5c66-4cf5-8815-929297ddfdf6.jpg": {
+      "bytes": 294489,
+      "format": "JPEG",
+      "height": 512,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "7.0",
+          "Model": "526mixV15.safetensors",
+          "Sampler": "dpmpp_2m_sde",
+          "Seed": "319368368",
+          "Size-1": "512",
+          "Size-2": "512",
+          "Source Identifier": "StableSwarmUI",
+          "Steps": "20",
+          "aspectratio": "1:1",
+          "date": "2024-01-18",
+          "final_height": 512,
+          "final_width": 512,
+          "generation_time": "9.09 (prep) and 4.98 (gen) seconds",
+          "personalnote": "SSUI test",
+          "scheduler": "karras",
+          "swarm_version": "0.6.1.0",
+          "vae": "vae-ft-mse-840000-ema-pruned.vae.pt"
+        },
+        "pos_prompt": [
+          "an oil painting of majestic sunset on countryside",
+          "vivid colors"
+        ],
+        "raw_info": "an oil painting of majestic sunset on countryside, vivid colors\nNegative prompt: frame, low quality\nSteps: 20, Sampler: dpmpp_2m_sde, CFG scale: 7.0, Seed: 319368368, Size: 512x512, Model: 526mixV15.safetensors, aspectratio: 1:1, personalnote: SSUI test, vae: vae-ft-mse-840000-ema-pruned.vae.pt, scheduler: karras, swarm_version: 0.6.1.0, date: 2024-01-18, generation_time: 9.09 (prep) and 4.98 (gen) seconds, Source Identifier: StableSwarmUI",
+        "source_identifier": "StableSwarmUI"
+      },
+      "sha256": "89f70276a307f6438321103730d616b9a3ba25f1b7769436c3765a6d4b66edcb",
+      "width": 512
+    },
+    "320205499-f83653f0-08ae-4b81-869b-e4e415470aa9.jpg": {
+      "bytes": 186268,
+      "format": "JPEG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "App": "SD.Next",
+          "Backend": "Diffusers",
+          "Batch-1": "1",
+          "Batch-2": "4",
+          "CFG scale": "6",
+          "Face restoration": "Face HiRes",
+          "Index-1": "1",
+          "Index-2": "2",
+          "Model": "sd_xl_base_1.0_0.9vae",
+          "Model hash": "e6bb9ea85b",
+          "Operations": "face; txt2img",
+          "Parser": "Full parser",
+          "Pipeline": "StableDiffusionXLPipeline",
+          "Sampler": "Euler a",
+          "Sampler options": "",
+          "Seed": "3886959299",
+          "Size-1": "1024",
+          "Size-2": "1024",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "25",
+          "Version": "82973c4",
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "mermaid ariel in the ocean"
+        ],
+        "raw_info": "mermaid ariel in the ocean\nNegative prompt: nsfw, badhandv4\nSteps: 25, Seed: 3886959299, Sampler: Euler a, CFG scale: 6, Size: 1024x1024, Batch: 1x4, Index: 1x2, Parser: Full parser, Model: sd_xl_base_1.0_0.9vae, Model hash: e6bb9ea85b, Backend: Diffusers, App: SD.Next, Version: 82973c4, Operations: face; txt2img, Face restoration: Face HiRes, Sampler options: , Pipeline: StableDiffusionXLPipeline, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "1e2516d6aa5633e882468c5575afd500d155fa7e4899ed3a373dd3b3670f048d",
+      "width": 1024
+    },
+    "322325751-54b03d23-2441-4e57-8d2e-a113614e64ca.jpg": {
+      "bytes": 128665,
+      "format": "JPEG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "4",
+          "Denoising strength": "0.64",
+          "Downcast alphas_cumprod": "True",
+          "Face restoration": "CodeFormer",
+          "Hires sampler": "DPM++ 2M",
+          "Hires schedule type": "Karras",
+          "Hires upscale": "2",
+          "Hires upscaler": "Latent",
+          "Model": "opendalle_v11",
+          "Model hash": "673887ace8",
+          "Sampler": "DPM++ 3M SDE",
+          "Schedule type": "Exponential",
+          "Seed": "28039198201078",
+          "Size-1": "512",
+          "Size-2": "512",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "35",
+          "VAE": "sdxlVAE_sdxlVAE.safetensors",
+          "VAE hash": "63aeecb90f",
+          "Version": "v1.9.0",
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "super closeup portrait",
+          "action shot",
+          "profoundly dark whiteish meadow",
+          "glass flowers",
+          "stains",
+          "space grunge style",
+          "jeanne d \u0019arc wearing white olive green used styled cotton frock",
+          "wielding thin silver sword",
+          "sci fi vibe",
+          "dirty",
+          "noisy",
+          "vintage monk style",
+          "very detailed",
+          "hd"
+        ],
+        "raw_info": "Super Closeup Portrait,action shot,Profoundly dark whiteish meadow,glass flowers,Stains,space grunge style,Jeanne d \u0019Arc wearing White Olive green used styled Cotton frock,Wielding thin silver sword,Sci-fi vibe,dirty,noisy,Vintage monk style,very detailed,hd,\nNegative prompt: bad quality, bad anatomy, worst quality, low quality, low resolutions, extra fingers, blur, blurry, ugly, wrongs proportions, watermark, image artifacts, lowres, jpeg artifacts, deformed, noisy image\nSteps: 35, Sampler: DPM++ 3M SDE, Schedule type: Exponential, CFG scale: 4, Seed: 28039198201078, Face restoration: CodeFormer, Size: 512x512, Model hash: 673887ace8, Model: opendalle_v11, VAE hash: 63aeecb90f, VAE: sdxlVAE_sdxlVAE.safetensors, Denoising strength: 0.64, Hires sampler: DPM++ 2M, Hires schedule type: Karras, Hires upscale: 2, Hires upscaler: Latent, Downcast alphas_cumprod: True, Version: v1.9.0, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "0e3ddf225b6b55b0033b4ebad658bb1563562cd4be4fd1153c6fa027e40599b5",
+      "width": 1024
+    },
+    "322325757-fe3725c7-8cc0-40bc-a81d-83e593290e27.jpg": {
+      "bytes": 136118,
+      "format": "JPEG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "4",
+          "Denoising strength": "0.78",
+          "Downcast alphas_cumprod": "True",
+          "Face restoration": "CodeFormer",
+          "Hires sampler": "DPM++ 2M",
+          "Hires schedule type": "Karras",
+          "Hires upscale": "2",
+          "Hires upscaler": "Latent",
+          "Model": "opendalle_v11",
+          "Model hash": "673887ace8",
+          "Sampler": "DPM++ 3M SDE",
+          "Schedule type": "Exponential",
+          "Seed": "28039198201078",
+          "Size-1": "512",
+          "Size-2": "512",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "35",
+          "VAE": "sdxlVAE_sdxlVAE.safetensors",
+          "VAE hash": "63aeecb90f",
+          "Version": "v1.9.0",
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "super closeup portrait",
+          "action shot",
+          "profoundly dark whiteish meadow",
+          "glass flowers",
+          "stains",
+          "space grunge style",
+          "jeanne d \u0019arc wearing white olive green used styled cotton frock",
+          "wielding thin silver sword",
+          "sci fi vibe",
+          "dirty",
+          "noisy",
+          "vintage monk style",
+          "very detailed",
+          "hd"
+        ],
+        "raw_info": "Super Closeup Portrait,action shot,Profoundly dark whiteish meadow,glass flowers,Stains,space grunge style,Jeanne d \u0019Arc wearing White Olive green used styled Cotton frock,Wielding thin silver sword,Sci-fi vibe,dirty,noisy,Vintage monk style,very detailed,hd,\nNegative prompt: bad quality, bad anatomy, worst quality, low quality, low resolutions, extra fingers, blur, blurry, ugly, wrongs proportions, watermark, image artifacts, lowres, jpeg artifacts, deformed, noisy image\nSteps: 35, Sampler: DPM++ 3M SDE, Schedule type: Exponential, CFG scale: 4, Seed: 28039198201078, Face restoration: CodeFormer, Size: 512x512, Model hash: 673887ace8, Model: opendalle_v11, VAE hash: 63aeecb90f, VAE: sdxlVAE_sdxlVAE.safetensors, Denoising strength: 0.78, Hires sampler: DPM++ 2M, Hires schedule type: Karras, Hires upscale: 2, Hires upscaler: Latent, Downcast alphas_cumprod: True, Version: v1.9.0, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "b6883aacfa01ad4392199e8a470e12dd3e8cbf5b0cc9f6ed02c6608626ffea88",
+      "width": 1024
+    },
+    "362496079-bc758e1b-2585-4fec-b2f7-7bbc1d2515af.png": {
+      "bytes": 2616381,
+      "format": "PNG",
+      "height": 1248,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "Smooth Anime 2 Style SDXL LoRA Pony Diffusion V6 XL",
+              "value": 0.8
+            },
+            {
+              "name": "Expressive H",
+              "value": 0.7
+            },
+            {
+              "name": "loraeyesxl",
+              "value": 1.0
+            },
+            {
+              "name": "Bdsm Feet",
+              "value": 1.0
+            },
+            {
+              "name": "TickLoRA PDXL a20042024",
+              "value": 0.8
+            },
+            {
+              "name": "Armpit tickling",
+              "value": 0.6
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "11",
+          "Denoising strength": "0.4",
+          "Hires steps": "12",
+          "Hires upscale": "1.5",
+          "Hires upscaler": "4xUltrasharp_4xUltrasharpV10",
+          "Lora hashes": "Smooth Anime 2 Style SDXL_LoRA_Pony Diffusion V6 XL: 91bf1becfe97, Expressive_H: 5671f20a9a6b, loraeyesxl: b260c011ea6e, Bdsm_Feet: 77805dcb1dfa, TickLoRA_PDXL_a20042024: 9ab75d854f55, Armpit_tickling: 68d5ca05d5ef",
+          "Model": "3x3x3mixxl_v02",
+          "Model hash": "5db8b33ca4",
+          "Module 1": "xlVAEC_f051",
+          "Sampler": "DPM++ 3M SDE",
+          "Schedule type": "Karras",
+          "Seed": "1498175168",
+          "Size-1": "1216",
+          "Size-2": "832",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "50",
+          "TI": "zPDXL2, zPDXLpg, zPDXL2, zPDXLpg",
+          "Version": "f2.0.1v1.10.1-previous-447-g3c4eb78c",
+          "final_height": 1248,
+          "final_width": 1824
+        },
+        "pos_prompt": [
+          "score 9",
+          "score 8 up",
+          "score 7 up",
+          "rating safe",
+          "source anime",
+          "masterpiece",
+          "best quality",
+          "lots of details",
+          "shiny skin",
+          "zpdxl2",
+          "zpdxlpg",
+          "wooden stocks",
+          "bondage bench",
+          "feet locked in stocks",
+          "feet tickle",
+          "1girl",
+          "sitting",
+          "restrained on bondage bench",
+          "barefoot",
+          "feet",
+          "soles",
+          "toes",
+          "toes curl",
+          "solo focus",
+          "tickling",
+          "tkl",
+          "torso grab",
+          "pectoral grab",
+          "disembodied limb",
+          "armpit tickling",
+          "blush",
+          "embarrassed",
+          "tears",
+          "streaming tears",
+          "laughing",
+          "spread legs",
+          "saliva"
+        ],
+        "raw_info": "score_9, score_8_up,score_7_up, rating_safe, source_anime, masterpiece, best quality, lots of details, shiny skin,\nzPDXL2, zPDXLpg, \n<lora:Smooth Anime 2 Style SDXL_LoRA_Pony Diffusion V6 XL:0.8> <lora:Expressive_H:0.7>  <lora:loraeyesxl:1>\n<lora:Bdsm_Feet:1> wooden stocks, bondage bench, feet locked in stocks, feet tickle,\n1girl, sitting, restrained on bondage bench, barefoot, feet, soles, toes, wooden stocks, toes curl, solo focus,\n<lora:TickLoRA_PDXL_a20042024:0.8> tickling,tkl, torso grab, pectoral grab,disembodied limb, \n<lora:Armpit_tickling:0.6> armpit tickling,\nblush, embarrassed, tears, streaming tears, laughing, spread legs, saliva,\nNegative prompt: zPDXL2-neg, zPDXLpg-neg, \n3d,realistic, lowres, low resolution,low detail, worst quality, low quality, unfinished, blurry, monochrome,sketch, splitscreen, poorly drawn,simple background,\nwatercolor, glitch, displeasing, very displeasing, jpeg artifacts, chromatic aberration, artistic error, scan, abstract,\ntext, (watermark:1.3), disfigured, (malformed:1.3), malformed body, merged,\nbad anatomy,bad proportions,deformed,deformed anatomy,deformed fingers,deformed arms,deformed hands,deformed face,extra fingers, \nSteps: 50, Sampler: DPM++ 3M SDE, Schedule type: Karras, CFG scale: 11, Seed: 1498175168, Size: 1216x832, Model hash: 5db8b33ca4, Model: 3x3x3mixxl_v02, Denoising strength: 0.4, Hires upscale: 1.5, Hires steps: 12, Hires upscaler: 4xUltrasharp_4xUltrasharpV10, Lora hashes: \"Smooth Anime 2 Style SDXL_LoRA_Pony Diffusion V6 XL: 91bf1becfe97, Expressive_H: 5671f20a9a6b, loraeyesxl: b260c011ea6e, Bdsm_Feet: 77805dcb1dfa, TickLoRA_PDXL_a20042024: 9ab75d854f55, Armpit_tickling: 68d5ca05d5ef\", TI: \"zPDXL2, zPDXLpg, zPDXL2, zPDXLpg\", Version: f2.0.1v1.10.1-previous-447-g3c4eb78c, Module 1: xlVAEC_f051, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "abd6a8505f082e73b8554d427c6dfe0695fd4a3d35511bc77293efad54524258",
+      "width": 1824
+    },
+    "383215144-f523c83d-8d70-4e3a-8ddd-b8cf840df130.png": {
+      "bytes": 1590153,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "",
+          "pos_prompt_raw": "brain made of marbles"
+        },
+        "meta": {
+          "Model": "checkpoints/flux1-dev-fp8.safetensors",
+          "Sampler": "euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 20,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "brain made of marbles"
+        ],
+        "raw_info": "brain made of marbles\nNegative prompt: \nSteps: 20, Sampler: euler, Model: checkpoints/flux1-dev-fp8.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "16d2aa8a900bda4137a0d2931bc8d14894565651eb96b468b007a189086c40ba",
+      "width": 1024
+    },
+    "383215349-3f0c0128-e8ab-4c55-93f6-fb51c6a9eae3.png": {
+      "bytes": 1137853,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "",
+          "pos_prompt_raw": "an apple II computer made of marbles"
+        },
+        "meta": {
+          "Model": "checkpoints/flux1-dev-fp8.safetensors",
+          "Sampler": "euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 20,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "an apple ii computer made of marbles"
+        ],
+        "raw_info": "an apple II computer made of marbles\nNegative prompt: \nSteps: 20, Sampler: euler, Model: checkpoints/flux1-dev-fp8.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "e290d456c80cfe4761ea1b12201702f4cf6e455390eb9e09a9675c6ee514118a",
+      "width": 1024
+    },
+    "383215452-38fe7f57-1c20-4e82b-af9c-50c695fae95a.png": {
+      "bytes": 1588995,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "",
+          "pos_prompt_raw": "a small blue marble surrounded by moss of various colors"
+        },
+        "meta": {
+          "Model": "checkpoints/flux1-dev-fp8.safetensors",
+          "Sampler": "euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 20,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "a small blue marble surrounded by moss of various colors"
+        ],
+        "raw_info": "a small blue marble surrounded by moss of various colors\nNegative prompt: \nSteps: 20, Sampler: euler, Model: checkpoints/flux1-dev-fp8.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "4d6ad222f3cc8e6baeaa5c62194c28dc34301da7c2fb0efbcfbbbca1a3c0401f",
+      "width": 1024
+    },
+    "389194759-7f78f0cf-1e52-4dbb-a31b-468207b5f8b8.png": {
+      "bytes": 1594763,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "",
+          "pos_prompt_raw": "Giralda in miro style"
+        },
+        "meta": {
+          "Model": "sd3.5_large_fp8_scaled.safetensors",
+          "Sampler": "euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 20,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "giralda in miro style"
+        ],
+        "raw_info": "Giralda in miro style\nNegative prompt: \nSteps: 20, Sampler: euler, Model: sd3.5_large_fp8_scaled.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "b871c05b319afe8583329775eb74dfce9637a43ce6d1e4ecec6176fd90fa469c",
+      "width": 1024
+    },
+    "558201815-b760007d4a-0f5f-404f-8a9b-a494a046fba9.png": {
+      "bytes": 4304978,
+      "format": "PNG",
+      "height": 1088,
+      "result": {
+        "extra": {},
+        "meta": {
+          "CFG scale": "Unknown",
+          "Model": "schnellmodeFLUXS_v2Q6KGGUF.gguf",
+          "Model hash": "blake3:b25911554b125210f997222e6f3ec8a18e0bd9cf7a8bd4aba8f3f61b5cbc15f7",
+          "Source Identifier": "InvokeAI",
+          "Steps": "Unknown",
+          "final_height": 1088,
+          "final_width": 1920,
+          "seed": "453992075"
+        },
+        "pos_prompt": [
+          "nsfw",
+          "explicit++++",
+          "sexy situation",
+          "futuristic",
+          "alien planet",
+          "masterpiece",
+          "8k quality",
+          "very detailed environment",
+          "cinematic effect",
+          "high contrast"
+        ],
+        "raw_info": "nsfw, explicit++++, sexy situation, futuristic, alien planet,\nmasterpiece, 8k quality, very detailed environment, cinematic effect, high contrast\nNegative prompt: lowres, bad quality, worst quality,bad anatomy, sketch, jpeg artifacts, ugly, poorly drawn,blurry, transparent background,tears, censored, (simple background:1.6), artist name, signature, watermark, holding, deformed hands \nSteps: Unknown, Source Identifier: InvokeAI, CFG scale: Unknown, Model: schnellmodeFLUXS_v2Q6KGGUF.gguf, Model hash: blake3:b25911554b125210f997222e6f3ec8a18e0bd9cf7a8bd4aba8f3f61b5cbc15f7, seed: 453992075",
+        "source_identifier": "InvokeAI"
+      },
+      "sha256": "a8e41b6f0899d3ff09cb31b4dc8a7b01cbb25d6fbe8031d2959731dd8590a45b",
+      "width": 1920
+    },
+    "563657767-34e6d7b5-3bf8-462a-8f58-3f063a8c0f6b.png": {
+      "bytes": 2201095,
+      "format": "PNG",
+      "height": 1728,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "menstruation, menstral bleed, blood, wedgie, long torso,2navels,worst quality,normal quality,monochrome,rough sketch,bad anatomy, fewer digits,extra digits,text,embedding:unaestheticXL_AYv1, loli,",
+          "pos_prompt_raw": "(mature female, middle age, MILF, voluptuous:1.1), (black hair, single low-braided long hair, hair over shoulder, under-rim eyewear:1.1), (medium breasts), (qipao:1), \n(smiling, embarrassed, half-closed eyes, sexual meanings:0.4), \n(blush, hetero, closed eyes, breast grab, grabbing, breasts, sitting, closed mouth, grabbing from behind, solo focus, indoors, from above, sweat,:0.9),\nbed sheet, night, \n\ncovered nipples, wet crotch, \nuncensored, nsfw,\nabsurdres, \nbest quality,masterpiece,amazing quality,"
+        },
+        "meta": {
+          "Model": "aiponyanime_v2.safetensors",
+          "Sampler": "euler_ancestral",
+          "Source Identifier": "ComfyUI",
+          "Steps": 34,
+          "final_height": 1728,
+          "final_width": 1184
+        },
+        "pos_prompt": [
+          "mature female",
+          "middle age",
+          "milf",
+          "voluptuous",
+          "black hair",
+          "single low braided long hair",
+          "hair over shoulder",
+          "under rim eyewear",
+          "medium breasts",
+          "qipao",
+          "smiling",
+          "embarrassed",
+          "half closed eyes",
+          "sexual meanings",
+          "blush",
+          "hetero",
+          "closed eyes",
+          "breast grab",
+          "grabbing",
+          "breasts",
+          "sitting",
+          "closed mouth",
+          "grabbing from behind",
+          "solo focus",
+          "indoors",
+          "from above",
+          "sweat",
+          "bed sheet",
+          "night",
+          "covered nipples",
+          "wet crotch",
+          "uncensored",
+          "nsfw",
+          "absurdres",
+          "best quality",
+          "masterpiece",
+          "amazing quality"
+        ],
+        "raw_info": "(mature female, middle age, MILF, voluptuous:1.1), (black hair, single low-braided long hair, hair over shoulder, under-rim eyewear:1.1), (medium breasts), (qipao:1), \n(smiling, embarrassed, half-closed eyes, sexual meanings:0.4), \n(blush, hetero, closed eyes, breast grab, grabbing, breasts, sitting, closed mouth, grabbing from behind, solo focus, indoors, from above, sweat,:0.9),\nbed sheet, night, \n\ncovered nipples, wet crotch, \nuncensored, nsfw,\nabsurdres, \nbest quality,masterpiece,amazing quality,\nNegative prompt: menstruation, menstral bleed, blood, wedgie, long torso,2navels,worst quality,normal quality,monochrome,rough sketch,bad anatomy, fewer digits,extra digits,text,embedding:unaestheticXL_AYv1, loli,\nSteps: 34, Sampler: euler_ancestral, Model: aiponyanime_v2.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "626f265e1a1720d4d6ed26ab4d17eb36db5208dc2cc2a8ad592b04bffc0cf2de",
+      "width": 1184
+    },
+    "563657809-00376be2-6647-4328-8b0c-57624d3d4a03.png": {
+      "bytes": 1868479,
+      "format": "PNG",
+      "height": 1728,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "cameltoe, pussy, highleg, menstruation, menstral bleed, blood, wedgie, long torso,2navels,worst quality,normal quality,monochrome,rough sketch,bad anatomy, fewer digits,extra digits,text,embedding:unaestheticXL_AYv1, loli,",
+          "pos_prompt_raw": "(mature female, middle age, MILF, voluptuous:1.1), (black hair, single low-braided long hair, hair over shoulder, under-rim eyewear:1.1), (medium breasts), (one-piece swimsuit:1), \n(gentle smile, half-closed eyes, orgasm, blush, :0.4), \n(straddling, from below, ground level view, spread legs, standing, crotch stain, crotch focus, crotch close-up, straddling over viewer, arms behind back:0.9),\nbed sheet, night, \n\ncovered nipples, \nuncensored, nsfw,\nabsurdres, \nbest quality,masterpiece,amazing quality,"
+        },
+        "meta": {
+          "Model": "aiponyanime_v2.safetensors",
+          "Sampler": "euler_ancestral",
+          "Source Identifier": "ComfyUI",
+          "Steps": 34,
+          "final_height": 1728,
+          "final_width": 1184
+        },
+        "pos_prompt": [
+          "mature female",
+          "middle age",
+          "milf",
+          "voluptuous",
+          "black hair",
+          "single low braided long hair",
+          "hair over shoulder",
+          "under rim eyewear",
+          "medium breasts",
+          "one piece swimsuit",
+          "gentle smile",
+          "half closed eyes",
+          "orgasm",
+          "blush",
+          "straddling",
+          "from below",
+          "ground level view",
+          "spread legs",
+          "standing",
+          "crotch stain",
+          "crotch focus",
+          "crotch close up",
+          "straddling over viewer",
+          "arms behind back",
+          "bed sheet",
+          "night",
+          "covered nipples",
+          "uncensored",
+          "nsfw",
+          "absurdres",
+          "best quality",
+          "masterpiece",
+          "amazing quality"
+        ],
+        "raw_info": "(mature female, middle age, MILF, voluptuous:1.1), (black hair, single low-braided long hair, hair over shoulder, under-rim eyewear:1.1), (medium breasts), (one-piece swimsuit:1), \n(gentle smile, half-closed eyes, orgasm, blush, :0.4), \n(straddling, from below, ground level view, spread legs, standing, crotch stain, crotch focus, crotch close-up, straddling over viewer, arms behind back:0.9),\nbed sheet, night, \n\ncovered nipples, \nuncensored, nsfw,\nabsurdres, \nbest quality,masterpiece,amazing quality,\nNegative prompt: cameltoe, pussy, highleg, menstruation, menstral bleed, blood, wedgie, long torso,2navels,worst quality,normal quality,monochrome,rough sketch,bad anatomy, fewer digits,extra digits,text,embedding:unaestheticXL_AYv1, loli,\nSteps: 34, Sampler: euler_ancestral, Model: aiponyanime_v2.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "9ec28fe81152afed9f8ce13f8c20d697a369a6ad06cea2557902c67654fcb6eb",
+      "width": 1184
+    },
+    "comfyui_2x_4012恶4151084-4f68-a1a1-54a38a10c8e8.png": {
+      "bytes": 1205656,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "",
+          "pos_prompt_raw": "many little bart simpsons swiming inside a pint glass of beer"
+        },
+        "meta": {
+          "Model": null,
+          "Sampler": "euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 20,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "many little bart simpsons swiming inside a pint glass of beer"
+        ],
+        "raw_info": "many little bart simpsons swiming inside a pint glass of beer\nNegative prompt: \nSteps: 20, Sampler: euler, Model: None, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "7c0df75c16bf314c116e1baf6582d725aa8c1bfe8a4b8966b7ae6ecdc3138481",
+      "width": 1024
+    },
+    "comfyui_2x_4012恶4喜喜阿萨4-4f68-a1a1-54a38a10c8e8.png": {
+      "bytes": 1594763,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "",
+          "pos_prompt_raw": "Giralda in miro style"
+        },
+        "meta": {
+          "Model": "sd3.5_large_fp8_scaled.safetensors",
+          "Sampler": "euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 20,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "giralda in miro style"
+        ],
+        "raw_info": "Giralda in miro style\nNegative prompt: \nSteps: 20, Sampler: euler, Model: sd3.5_large_fp8_scaled.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "b871c05b319afe8583329775eb74dfce9637a43ce6d1e4ecec6176fd90fa469c",
+      "width": 1024
+    },
+    "comfyui_2x_403061063-94099f3e-0084-4f68-a1a1-54a38a10c8e8.png": {
+      "bytes": 1137853,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "",
+          "pos_prompt_raw": "an apple II computer made of marbles"
+        },
+        "meta": {
+          "Model": "checkpoints/flux1-dev-fp8.safetensors",
+          "Sampler": "euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 20,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "an apple ii computer made of marbles"
+        ],
+        "raw_info": "an apple II computer made of marbles\nNegative prompt: \nSteps: 20, Sampler: euler, Model: checkpoints/flux1-dev-fp8.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "e290d456c80cfe4761ea1b12201702f4cf6e455390eb9e09a9675c6ee514118a",
+      "width": 1024
+    },
+    "comfyui_webp/622361275-f16b2fd5-014b-42d1-a454-ebc8c3efaa03.webp": {
+      "bytes": 954048,
+      "format": "WEBP",
+      "height": 840,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "1.0",
+          "Hashes": "{\"model\": \"498267e175\"",
+          "Model": "2dn_illustV2",
+          "Model hash": "498267e175",
+          "Sampler": "er_sde_beta",
+          "Seed": "886856630138500",
+          "Size-1": "1256",
+          "Size-2": "840",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "8",
+          "TI hashes": "",
+          "VAE": "wan_2.1_vae",
+          "VAE hash": "2fc39d3135",
+          "Version": "ComfyUI",
+          "final_height": 840,
+          "final_width": 1256
+        },
+        "pos_prompt": [
+          "an amateur digital photograph captures a small dachshund fast asleep",
+          "nestled deeply within a soft",
+          "voluminous cloud of pastel cotton candy floating in the sky. the scene is set during a vibrant sunrise",
+          "with warm",
+          "golden light breaking through the horizon and glistening brilliantly off the dog's short",
+          "smooth fur. the surrounding cotton candy clouds are rendered in a palette of powdery pinks",
+          "soft blues",
+          "and pale purples",
+          "creating a dreamy and ethereal atmosphere. the composition is a close up shot",
+          "focusing on the peaceful expression of the sleeping dachshund amidst the sugary",
+          "cloud like textures. the lighting is natural and bright",
+          "emphasizing the shimmering quality of the fur and the soft",
+          "diffused edges of the colorful candy clouds.",
+          "<lora",
+          "amateur digital snapshot",
+          "candid",
+          "smartphone capture",
+          "high iso noise",
+          "direct on camera flash."
+        ],
+        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds., <lora:Krea2/styles/RealisticSnapshotKrea2: 0.7> , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nNegative prompt: \nSteps: 8, Sampler: er_sde_beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model hash: 498267e175, Model: 2dn_illustV2, VAE hash: 2fc39d3135, VAE: wan_2.1_vae, TI hashes: \"\", Version: ComfyUI, Hashes: {\"model\": \"498267e175\", \"vae\": \"2fc39d3135\"}, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "9a833a8fb02df9597fcb7f2d0ab74522ebff1ab9493721786436ee4635ad0022",
+      "width": 1256
+    },
+    "comfyui_webp/622361280-431cca3e-dc89-412d-b20e-c62df110a8bc.jpg": {
+      "bytes": 633212,
+      "format": "JPEG",
+      "height": 840,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "1.0",
+          "Hashes": "{\"model\": \"498267e175\"",
+          "Model": "2dn_illustV2",
+          "Model hash": "498267e175",
+          "Sampler": "er_sde_beta",
+          "Seed": "886856630138500",
+          "Size-1": "1256",
+          "Size-2": "840",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "8",
+          "TI hashes": "",
+          "VAE": "wan_2.1_vae",
+          "VAE hash": "2fc39d3135",
+          "Version": "ComfyUI",
+          "final_height": 840,
+          "final_width": 1256
+        },
+        "pos_prompt": [
+          "an amateur digital photograph captures a small dachshund fast asleep",
+          "nestled deeply within a soft",
+          "voluminous cloud of pastel cotton candy floating in the sky. the scene is set during a vibrant sunrise",
+          "with warm",
+          "golden light breaking through the horizon and glistening brilliantly off the dog's short",
+          "smooth fur. the surrounding cotton candy clouds are rendered in a palette of powdery pinks",
+          "soft blues",
+          "and pale purples",
+          "creating a dreamy and ethereal atmosphere. the composition is a close up shot",
+          "focusing on the peaceful expression of the sleeping dachshund amidst the sugary",
+          "cloud like textures. the lighting is natural and bright",
+          "emphasizing the shimmering quality of the fur and the soft",
+          "diffused edges of the colorful candy clouds.",
+          "<lora",
+          "amateur digital snapshot",
+          "candid",
+          "smartphone capture",
+          "high iso noise",
+          "direct on camera flash."
+        ],
+        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds., <lora:Krea2/styles/RealisticSnapshotKrea2: 0.7> , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nNegative prompt: \nSteps: 8, Sampler: er_sde_beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model hash: 498267e175, Model: 2dn_illustV2, VAE hash: 2fc39d3135, VAE: wan_2.1_vae, TI hashes: \"\", Version: ComfyUI, Hashes: {\"model\": \"498267e175\", \"vae\": \"2fc39d3135\"}, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "03a49c43ca355bf6b95370f77319aaac4802af1cbfc45780f261a0070a9acc1d",
+      "width": 1256
+    },
+    "comfyui_webp/622361282-386ac68f-7b4f-4990-89bb-c04f9dc427c5.png": {
+      "bytes": 1361583,
+      "format": "PNG",
+      "height": 840,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "1.0",
+          "Hashes": "{\"model\": \"498267e175\"",
+          "Model": "2dn_illustV2",
+          "Model hash": "498267e175",
+          "Sampler": "er_sde_beta",
+          "Seed": "886856630138500",
+          "Size-1": "1256",
+          "Size-2": "840",
+          "Source Identifier": "ComfyUI",
+          "Steps": "8",
+          "TI hashes": "",
+          "VAE": "wan_2.1_vae",
+          "VAE hash": "2fc39d3135",
+          "Version": "ComfyUI",
+          "final_height": 840,
+          "final_width": 1256
+        },
+        "pos_prompt": [
+          "an amateur digital photograph captures a small dachshund fast asleep",
+          "nestled deeply within a soft",
+          "voluminous cloud of pastel cotton candy floating in the sky. the scene is set during a vibrant sunrise",
+          "with warm",
+          "golden light breaking through the horizon and glistening brilliantly off the dog's short",
+          "smooth fur. the surrounding cotton candy clouds are rendered in a palette of powdery pinks",
+          "soft blues",
+          "and pale purples",
+          "creating a dreamy and ethereal atmosphere. the composition is a close up shot",
+          "focusing on the peaceful expression of the sleeping dachshund amidst the sugary",
+          "cloud like textures. the lighting is natural and bright",
+          "emphasizing the shimmering quality of the fur and the soft",
+          "diffused edges of the colorful candy clouds.",
+          "<lora",
+          "amateur digital snapshot",
+          "candid",
+          "smartphone capture",
+          "high iso noise",
+          "direct on camera flash."
+        ],
+        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds., <lora:Krea2/styles/RealisticSnapshotKrea2: 0.7> , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nNegative prompt: \nSteps: 8, Sampler: er_sde_beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model hash: 498267e175, Model: 2dn_illustV2, VAE hash: 2fc39d3135, VAE: wan_2.1_vae, TI hashes: \"\", Version: ComfyUI, Hashes: {\"model\": \"498267e175\", \"vae\": \"2fc39d3135\"}, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "9cfc97a802a0714fbdf48810c468a578466cd531bdda2d6af797dae6021aa06b",
+      "width": 1256
+    },
+    "comfyui_webp/622361287-e5300350-77b7-49e5-aaa6-c0fa50a7c014.png": {
+      "bytes": 1340107,
+      "format": "PNG",
+      "height": 840,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "1.0",
+          "Civitai resources": "[{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\"",
+          "Model": "krea2",
+          "Sampler": "er_sde_beta",
+          "Seed": "886856630138500",
+          "Size-1": "1256",
+          "Size-2": "840",
+          "Source Identifier": "ComfyUI",
+          "Steps": "8",
+          "Version": "ComfyUI",
+          "final_height": 840,
+          "final_width": 1256,
+          "urn": "air:krea2:lora:civitai:2268008@3084537\"}]"
+        },
+        "pos_prompt": [
+          "an amateur digital photograph captures a small dachshund fast asleep",
+          "nestled deeply within a soft",
+          "voluminous cloud of pastel cotton candy floating in the sky. the scene is set during a vibrant sunrise",
+          "with warm",
+          "golden light breaking through the horizon and glistening brilliantly off the dog's short",
+          "smooth fur. the surrounding cotton candy clouds are rendered in a palette of powdery pinks",
+          "soft blues",
+          "and pale purples",
+          "creating a dreamy and ethereal atmosphere. the composition is a close up shot",
+          "focusing on the peaceful expression of the sleeping dachshund amidst the sugary",
+          "cloud like textures. the lighting is natural and bright",
+          "emphasizing the shimmering quality of the fur and the soft",
+          "diffused edges of the colorful candy clouds.",
+          "amateur digital snapshot",
+          "candid",
+          "smartphone capture",
+          "high iso noise",
+          "direct on camera flash."
+        ],
+        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds.,  , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nNegative prompt: \nSteps: 8, Sampler: er_sde_beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model: krea2, Version: ComfyUI, Civitai resources: [{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\",\"versionName\":\"Krea2 (v0.5)\",\"weight\":0.7,\"air\":\"urn:air:krea2:lora:civitai:2268008@3084537\"}], Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "9650ef47b588f377189451272b7cf83a99f8e427e2e2439014fc8404fedfef69",
+      "width": 1256
+    },
+    "comfyui_webp/622361289-051aee96-acd7-4e26-9bb9-8b912d8545c6.jpg": {
+      "bytes": 222850,
+      "format": "JPEG",
+      "height": 840,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "1.0",
+          "Civitai resources": "[{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\"",
+          "Model": "krea2",
+          "Sampler": "er_sde_beta",
+          "Seed": "886856630138500",
+          "Size-1": "1256",
+          "Size-2": "840",
+          "Source Identifier": "ComfyUI",
+          "Steps": "8",
+          "Version": "ComfyUI",
+          "final_height": 840,
+          "final_width": 1256,
+          "urn": "air:krea2:lora:civitai:2268008@3084537\"}]"
+        },
+        "pos_prompt": [
+          "an amateur digital photograph captures a small dachshund fast asleep",
+          "nestled deeply within a soft",
+          "voluminous cloud of pastel cotton candy floating in the sky. the scene is set during a vibrant sunrise",
+          "with warm",
+          "golden light breaking through the horizon and glistening brilliantly off the dog's short",
+          "smooth fur. the surrounding cotton candy clouds are rendered in a palette of powdery pinks",
+          "soft blues",
+          "and pale purples",
+          "creating a dreamy and ethereal atmosphere. the composition is a close up shot",
+          "focusing on the peaceful expression of the sleeping dachshund amidst the sugary",
+          "cloud like textures. the lighting is natural and bright",
+          "emphasizing the shimmering quality of the fur and the soft",
+          "diffused edges of the colorful candy clouds.",
+          "amateur digital snapshot",
+          "candid",
+          "smartphone capture",
+          "high iso noise",
+          "direct on camera flash."
+        ],
+        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds.,  , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nNegative prompt: \nSteps: 8, Sampler: er_sde_beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model: krea2, Version: ComfyUI, Civitai resources: [{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\",\"versionName\":\"Krea2 (v0.5)\",\"weight\":0.7,\"air\":\"urn:air:krea2:lora:civitai:2268008@3084537\"}], Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "4734ba2f764065e0336df63fd4cff01b896e402cb28dc21e5be297f0907243ce",
+      "width": 1256
+    },
+    "comfyui_webp/622361296-9f1b386f-e5d8-43e8-94c3-759369ad4fac.webp": {
+      "bytes": 170290,
+      "format": "WEBP",
+      "height": 840,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "1.0",
+          "Civitai resources": "[{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\"",
+          "Model": "krea2",
+          "Sampler": "er_sde_beta",
+          "Seed": "886856630138500",
+          "Size-1": "1256",
+          "Size-2": "840",
+          "Source Identifier": "ComfyUI",
+          "Steps": "8",
+          "Version": "ComfyUI",
+          "final_height": 840,
+          "final_width": 1256,
+          "urn": "air:krea2:lora:civitai:2268008@3084537\"}]"
+        },
+        "pos_prompt": [
+          "an amateur digital photograph captures a small dachshund fast asleep",
+          "nestled deeply within a soft",
+          "voluminous cloud of pastel cotton candy floating in the sky. the scene is set during a vibrant sunrise",
+          "with warm",
+          "golden light breaking through the horizon and glistening brilliantly off the dog's short",
+          "smooth fur. the surrounding cotton candy clouds are rendered in a palette of powdery pinks",
+          "soft blues",
+          "and pale purples",
+          "creating a dreamy and ethereal atmosphere. the composition is a close up shot",
+          "focusing on the peaceful expression of the sleeping dachshund amidst the sugary",
+          "cloud like textures. the lighting is natural and bright",
+          "emphasizing the shimmering quality of the fur and the soft",
+          "diffused edges of the colorful candy clouds.",
+          "amateur digital snapshot",
+          "candid",
+          "smartphone capture",
+          "high iso noise",
+          "direct on camera flash."
+        ],
+        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds.,  , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nNegative prompt: \nSteps: 8, Sampler: er_sde_beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model: krea2, Version: ComfyUI, Civitai resources: [{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\",\"versionName\":\"Krea2 (v0.5)\",\"weight\":0.7,\"air\":\"urn:air:krea2:lora:civitai:2268008@3084537\"}], Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "1556187d5b1005401aa3b334aa7494d91f8a5634ee5ae8dfd8e26277a6ba84ad",
+      "width": 1256
+    },
+    "comfyui_webp/ComfyUI_00001_.webp": {
+      "bytes": 327734,
+      "format": "WEBP",
+      "height": 512,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "text, watermark",
+          "pos_prompt_raw": "beautiful scenery nature glass bottle landscape, , purple galaxy bottle,"
+        },
+        "meta": {
+          "Model": "v1-5-pruned-emaonly-fp16.safetensors",
+          "Sampler": "euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 20,
+          "final_height": 512,
+          "final_width": 512
+        },
+        "pos_prompt": [
+          "beautiful scenery nature glass bottle landscape",
+          "purple galaxy bottle"
+        ],
+        "raw_info": "beautiful scenery nature glass bottle landscape, , purple galaxy bottle,\nNegative prompt: text, watermark\nSteps: 20, Sampler: euler, Model: v1-5-pruned-emaonly-fp16.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "a690987fe4128a8ef3cac671436eb9e3ba7690699b040a18fa2b5bce6473597f",
+      "width": 512
+    },
+    "comfyui_webp/ComfyUI_was_0001.webp": {
+      "bytes": 120508,
+      "format": "WEBP",
+      "height": 512,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "text, watermark",
+          "pos_prompt_raw": "beautiful scenery nature glass bottle landscape, , purple galaxy bottle,"
+        },
+        "meta": {
+          "Model": "v1-5-pruned-emaonly-fp16.safetensors",
+          "Sampler": "euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 20,
+          "final_height": 512,
+          "final_width": 512
+        },
+        "pos_prompt": [
+          "beautiful scenery nature glass bottle landscape",
+          "purple galaxy bottle"
+        ],
+        "raw_info": "beautiful scenery nature glass bottle landscape, , purple galaxy bottle,\nNegative prompt: text, watermark\nSteps: 20, Sampler: euler, Model: v1-5-pruned-emaonly-fp16.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "ca23613a1b08651c5ad74a35f984dd73adf2780dceaa722b367e5e618916ef88",
+      "width": 512
+    },
+    "h9sur2.webp": {
+      "bytes": 137474,
+      "format": "WEBP",
+      "height": 1152,
+      "result": {
+        "extra": {},
+        "meta": {
+          "final_height": 1152,
+          "final_width": 768
+        },
+        "pos_prompt": [],
+        "raw_info": "",
+        "source_identifier": null
+      },
+      "sha256": "6a516fb1578ae5f6b084cba6cd616b1cf08c8fde6c26dce4aca5c949011658c9",
+      "width": 768
+    },
+    "issue961/klein.png": {
+      "bytes": 1717090,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "",
+          "pos_prompt_raw": "a breathtaking photo"
+        },
+        "meta": {
+          "Model": "flux-2-klein-9b-fp8.safetensors",
+          "Sampler": "linear/euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 4,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "a breathtaking photo"
+        ],
+        "raw_info": "a breathtaking photo\nNegative prompt: \nSteps: 4, Sampler: linear/euler, Model: flux-2-klein-9b-fp8.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "d10dd443ee5020e86681586ce4c340b44e4c4fb88beab653d758f072cfa46d2b",
+      "width": 1024
+    },
+    "issue961/sdxl-clownshark.png": {
+      "bytes": 1586266,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "grotesque",
+          "pos_prompt_raw": "a breathtaking photo"
+        },
+        "meta": {
+          "Model": "juggernautXL_ragnarokBy.safetensors",
+          "Sampler": "exponential/res_3s",
+          "Source Identifier": "ComfyUI",
+          "Steps": 16,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "a breathtaking photo"
+        ],
+        "raw_info": "a breathtaking photo\nNegative prompt: grotesque\nSteps: 16, Sampler: exponential/res_3s, Model: juggernautXL_ragnarokBy.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "0d8c8ca5fd7b160c750546ee55a8345ac07598c531302e0f60df3e2491d55055",
+      "width": 1024
+    },
+    "issue961/zit-not-readable.png": {
+      "bytes": 1997837,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "",
+          "pos_prompt_raw": "a breathtaking photo"
+        },
+        "meta": {
+          "Model": "z_image_turbo_int8_convrot.safetensors",
+          "Sampler": "linear/euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 8,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "a breathtaking photo"
+        ],
+        "raw_info": "a breathtaking photo\nNegative prompt: \nSteps: 8, Sampler: linear/euler, Model: z_image_turbo_int8_convrot.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "49be5382c287d1bb5aa8bfc97ce457c0272331ae5a0fccc7a7916759744f1510",
+      "width": 1024
+    },
+    "issue961/zit-readable.png": {
+      "bytes": 2000598,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "neg_prompt_raw": "",
+          "pos_prompt_raw": "a breathtaking photo"
+        },
+        "meta": {
+          "Model": "z_image_turbo_int8_convrot.safetensors",
+          "Sampler": "euler",
+          "Source Identifier": "ComfyUI",
+          "Steps": 8,
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "a breathtaking photo"
+        ],
+        "raw_info": "a breathtaking photo\nNegative prompt: \nSteps: 8, Sampler: euler, Model: z_image_turbo_int8_convrot.safetensors, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "4a2efb79a12cfd134374e41b6c78fc5f77ea47ee1f57946f65413bdf0a0f8a14",
+      "width": 1024
+    },
+    "lora_match/443753543-adfefffe-9799-47d6-94ec-5ff478433a0d.jpg": {
+      "bytes": 102184,
+      "format": "JPEG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "satoshi xy 04 000000",
+              "value": 1.0
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "ADetailer confidence": "0.3",
+          "ADetailer denoising strength": "0.4",
+          "ADetailer dilate erode": "4",
+          "ADetailer inpaint only masked": "True",
+          "ADetailer inpaint padding": "32",
+          "ADetailer mask blur": "4",
+          "ADetailer model": "face_yolov8n.pt",
+          "ADetailer version": "24.11.1",
+          "CFG scale": "5",
+          "Lora hashes": "satoshi-xy-04-000000: 24f34011e729",
+          "Model": "prefectPonyXL_v50",
+          "Model hash": "b90942c157",
+          "Sampler": "DPM++ 2M SDE",
+          "Schedule type": "Karras",
+          "Seed": "3422171280",
+          "Size-1": "1024",
+          "Size-2": "1024",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "20",
+          "Version": "f2.0.1v1.10.1-previous-635-gf5330788",
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "satoshi xy",
+          "solo",
+          "blue jacket",
+          "full body",
+          "sitting",
+          "fingerless gloves",
+          "baseball cap",
+          "looking down"
+        ],
+        "raw_info": "satoshi-xy,<lora:satoshi-xy-04-000000:1>,solo,blue jacket,full body,sitting,fingerless gloves,baseball cap,looking down\nNegative prompt: EasyNegative,\nSteps: 20, Sampler: DPM++ 2M SDE, Schedule type: Karras, CFG scale: 5, Seed: 3422171280, Size: 1024x1024, Model hash: b90942c157, Model: prefectPonyXL_v50, ADetailer model: face_yolov8n.pt, ADetailer confidence: 0.3, ADetailer dilate erode: 4, ADetailer mask blur: 4, ADetailer denoising strength: 0.4, ADetailer inpaint only masked: True, ADetailer inpaint padding: 32, ADetailer version: 24.11.1, Lora hashes: \"satoshi-xy-04-000000: 24f34011e729\", Version: f2.0.1v1.10.1-previous-635-gf5330788, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "6a3b3594483fc6c8d741b88f1f1611080ad4465949ea2ecbbd90d2fccc66101d",
+      "width": 1024
+    },
+    "lora_match/443754690-ec317ceb-5e5c-41df-b47b-adc2f244daff.jpg": {
+      "bytes": 162632,
+      "format": "JPEG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "satoshi xy 04 000000",
+              "value": 1.0
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "ADetailer confidence": "0.3",
+          "ADetailer denoising strength": "0.4",
+          "ADetailer dilate erode": "4",
+          "ADetailer inpaint only masked": "True",
+          "ADetailer inpaint padding": "32",
+          "ADetailer mask blur": "4",
+          "ADetailer model": "face_yolov8n.pt",
+          "ADetailer version": "24.11.1",
+          "CFG scale": "5",
+          "Lora hashes": "satoshi-xy-04-000000: 24f34011e729",
+          "Model": "prefectPonyXL_v3",
+          "Model hash": "a4547c11fd",
+          "Sampler": "DPM++ 2M SDE",
+          "Schedule type": "Karras",
+          "Seed": "3494394438",
+          "Size-1": "1024",
+          "Size-2": "1024",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "20",
+          "Version": "f2.0.1v1.10.1-previous-635-gf5330788",
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "satoshi xy",
+          "1boy",
+          "male focus",
+          "solo",
+          "closed mouth",
+          "full body",
+          "outdoors",
+          "sitting",
+          "baseball cap",
+          "white shirt",
+          "t shirt",
+          "shorts"
+        ],
+        "raw_info": "<lora:satoshi-xy-04-000000>,satoshi-xy,1boy,male focus,solo,closed mouth,full body,outdoors,sitting,baseball cap,white shirt,t-shirt,shorts,\nNegative prompt: EasyNegative,\nSteps: 20, Sampler: DPM++ 2M SDE, Schedule type: Karras, CFG scale: 5, Seed: 3494394438, Size: 1024x1024, Model hash: a4547c11fd, Model: prefectPonyXL_v3, ADetailer model: face_yolov8n.pt, ADetailer confidence: 0.3, ADetailer dilate erode: 4, ADetailer mask blur: 4, ADetailer denoising strength: 0.4, ADetailer inpaint only masked: True, ADetailer inpaint padding: 32, ADetailer version: 24.11.1, Lora hashes: \"satoshi-xy-04-000000: 24f34011e729\", Version: f2.0.1v1.10.1-previous-635-gf5330788, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "3c5b74a2efe671867309ff088e190941beed3291b705af0bf6fa00a8dd40cd2c",
+      "width": 1024
+    },
+    "parser-cases/dynamic-prompts/Incorrect Dynamic Prompts template parsing.jpg": {
+      "bytes": 141292,
+      "format": "JPEG",
+      "height": 859,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "7",
+          "Negative Template": "low quality",
+          "Seed": "387840411",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "25",
+          "Template": "Silhouette Art, hyperrealistic art, __lighting__, __composition__, __time__",
+          "final_height": 859,
+          "final_width": 302
+        },
+        "pos_prompt": [
+          "silhouette art",
+          "hyperrealistic art",
+          "lighting",
+          "composition",
+          "time"
+        ],
+        "raw_info": "Silhouette Art, hyperrealistic art, __lighting__, __composition__, __time__\nNegative prompt: low quality\nSteps: 25, CFG scale: 7, Seed: 387840411, Template: \"Silhouette Art, hyperrealistic art, __lighting__, __composition__, __time__\", Negative Template: \"low quality\", Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "5775ab008b333d58b068c634c9ac8d0d98c9bf78e53bc6ac97ca5229e282def1",
+      "width": 302
+    },
+    "parser-cases/lyco-txt/2023-07-13 06-20-54.jpg": {
+      "bytes": 144327,
+      "format": "JPEG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": [
+            {
+              "name": "shuV2",
+              "value": 0.8
+            },
+            {
+              "name": "shuimobysimV3",
+              "value": 0.7
+            }
+          ]
+        },
+        "meta": {
+          "final_height": 1024,
+          "final_width": 640
+        },
+        "pos_prompt": [
+          "shukezouma",
+          "negative space",
+          "shuimobysim",
+          "portrait of a woman standing",
+          "willow branches",
+          "masterpiece",
+          "best quality",
+          "traditional chinese ink painting",
+          "modelshoot style",
+          "peaceful",
+          "smile",
+          "looking at viewer",
+          "wearing long hanfu",
+          "hanfu",
+          "song",
+          "willow tree in background",
+          "wuchangshuo"
+        ],
+        "raw_info": "shukezouma, negative space, , shuimobysim , <lyco:shuV2:0.8>, portrait of a woman standing , willow branches, (masterpiece, best quality:1.2), traditional chinese ink painting, <lyco:shuimobysimV3:0.7>, modelshoot style, peaceful, (smile), looking at viewer, wearing long hanfu, hanfu, song, willow tree in background, wuchangshuo,\nNegative prompt: (worst quality:2), (low quality:2), (normal quality:2), lowres, normal quality, skin spots, acnes, skin blemishes, age spot, glans, (watermark:2),\nSteps: 30, Sampler: DPM++ SDE Karras, CFG scale: 3.5, Seed: 4044929143, Size: 640x1024, Model hash: bd83b90a2e, Model: Counterfeit-V2.5, Lora hashes: \"shuimobysimV3: 17cd20c7b6ea\", Version: v1.4.0-RC\n, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": null
+      },
+      "sha256": "a25ce67a51233d19cddb31a0f19477ee18cb7d8483770909055e32c8732ad61e",
+      "width": 640
+    },
+    "parser-cases/postprocess/000408d8cf2b516910eb5565bc98f598037a444fe7cee.jpg": {
+      "bytes": 854450,
+      "format": "JPEG",
+      "height": 2667,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "Postprocess upscale by": "4",
+          "Postprocess upscaler": "R-ESRGAN 4x+ Anime6B",
+          "Source Identifier": "Stable Diffusion web UI",
+          "final_height": 2667,
+          "final_width": 4000
+        },
+        "pos_prompt": [],
+        "raw_info": "Postprocess upscale by: 4, Postprocess upscaler: R-ESRGAN 4x+ Anime6B, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "14be57ff2f1b53b3dd75c1227892cbe66925e44863ddca426683c6534d684b6f",
+      "width": 4000
+    },
+    "parser-cases/z-image-turbo/20251227_220309_3298984.jpg": {
+      "bytes": 554301,
+      "format": "JPEG",
+      "height": 1104,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "0.0",
+          "Model": "Z-Image-Turbo",
+          "Sampler": "Euler",
+          "Seed": "3298984",
+          "Size-1": "1472",
+          "Size-2": "1104",
+          "Source Identifier": "Z-Image-Turbo API",
+          "Steps": "9",
+          "Version": "Z-Image-Turbo v1.0",
+          "additional_requirements": "奥斯塔特，战锤40k",
+          "ai_meta_prompt": "你是一位专业的图像生成提示词专家。\n\n用户要求： 奥斯塔特，战锤40k \n请在生成的提示词中充分体现这些额外要求。\n\n请创作一个详细的图像生成提示词，要求：\n\n1. **主体描述**：根据用户要求描述主要内容\n2. **细节刻画**：添加丰富的视觉细节\n3. **场景与氛围**：描述合适的场景和氛围\n4. **摄影/艺术风格**：高质量的视觉呈现风格\n\n请生成一个完整、详细、生动的提示词描述。只输出提示词内容，不要有任何其他文字，用户的要求优先级最高，优先满足。",
+          "final_height": 1104,
+          "final_width": 1472,
+          "template_id": "normal"
+        },
+        "pos_prompt": [
+          "masterpiece",
+          "best quality",
+          "ultra detailed illustration of a warhammer 40",
+          "000 ostath",
+          "vibrant colors",
+          "dramatic lighting",
+          "intricate design",
+          "8k resolution",
+          "cinematic",
+          "trending on artstation",
+          "unreal engine 5",
+          "rtx",
+          "very aesthetic",
+          "high fidelity",
+          "epic composition\n\n**主体描述**",
+          "a fearsome and noble character from the warhammer 40",
+          "000 universe. he is a towering",
+          "muscular figure wearing ornate and heavily battle scarred mark iii iron power armor",
+          "colored in a dark steel and bronze scheme with verdigris and rust on the edges. his helmet is removed",
+          "revealing a grim",
+          "weathered face with a stern expression",
+          "piercing eyes",
+          "and a cybernetic implant across one temple. he holds a massive",
+          "crackling power axe in one hand",
+          "its energy field casting a blue glow",
+          "and a combi bolter is mag locked to his thigh.\n\n**细节刻画**",
+          "blasphemous runes",
+          "and skull motifs. deep scratches",
+          "bullet pockmarks",
+          "and weld lines cover the surface. chains with purity seals and imperial insignias dangle from his waist and pauldrons. his gorget is adorned with a large imperial aquila. the armor's joints whir with hidden hydraulics. his face shows scars",
+          "grit",
+          "and a days old stubble. the power axe's blade is inscribed with litanies of hatred",
+          "and its energy field crackles with lightning arcs. the bolter shows detailed feed mechanisms and a worn",
+          "used finish.\n\n**场景与氛围**",
+          "filled with smoke plumes from distant explosions and the silhouettes of fallen titan war machines. broken machinery",
+          "burning wreckage",
+          "and the corpses of fallen foes chaos cultists and xenos litter the ground around him. the atmosphere is one of grim darkness",
+          "eternal war",
+          "and solemn defiance. a shaft of dramatic light breaks through the smoky clouds",
+          "illuminating him as a bastion in the darkness.\n\n**摄影艺术风格**",
+          "low angle shot from below to emphasize his monumental scale and heroism. dramatic",
+          "high contrast chiaroscuro lighting with strong rim light from the explosions behind him. the style is hyper realistic digital painting with a gritty",
+          "textured feel",
+          "reminiscent of the official warhammer 40",
+          "000 artwork by artists like adrian smith and john blanche. blending epic fantasy illustration with brutalist sci fi realism. volumetric lighting",
+          "atmospheric haze",
+          "and detailed particle effects dust",
+          "sparks",
+          "embers."
+        ],
+        "raw_info": "((masterpiece)), (best quality), ultra-detailed illustration of a Warhammer 40,000 Ostath, vibrant colors, dramatic lighting, intricate design, 8K resolution, cinematic, trending on ArtStation, Unreal Engine 5, RTX, very aesthetic, high-fidelity, epic composition\n\n**主体描述**:\nA full-body portrait of Ostath, a fearsome and noble character from the Warhammer 40,000 universe. He is a towering, muscular figure wearing ornate and heavily battle-scarred Mark III Iron Power Armor, colored in a dark steel and bronze scheme with verdigris and rust on the edges. His helmet is removed, revealing a grim, weathered face with a stern expression, piercing eyes, and a cybernetic implant across one temple. He holds a massive, crackling Power Axe in one hand, its energy field casting a blue glow, and a Combi-Bolter is mag-locked to his thigh.\n\n**细节刻画**:\nExtremely intricate details: Every ceramite plate of the armor is engraved with grim Gothic script, blasphemous runes, and skull motifs. Deep scratches, bullet pockmarks, and weld lines cover the surface. Chains with purity seals and Imperial insignias dangle from his waist and pauldrons. His gorget is adorned with a large Imperial Aquila. The armor's joints whir with hidden hydraulics. His face shows scars, grit, and a days-old stubble. The power axe's blade is inscribed with litanies of hatred, and its energy field crackles with lightning arcs. The Bolter shows detailed feed mechanisms and a worn, used finish.\n\n**场景与氛围**:\nHe stands defiantly atop a mound of rubble and twisted metal on a devastated forge world battlefield. The background is a hellish industrial wasteland under a blood-red sky, filled with smoke plumes from distant explosions and the silhouettes of fallen Titan war machines. Broken machinery, burning wreckage, and the corpses of fallen foes (chaos cultists and xenos) litter the ground around him. The atmosphere is one of grim darkness, eternal war, and solemn defiance. A shaft of dramatic light breaks through the smoky clouds, illuminating him as a bastion in the darkness.\n\n**摄影/艺术风格**:\nDynamic, low-angle shot from below to emphasize his monumental scale and heroism. Dramatic, high-contrast chiaroscuro lighting with strong rim light from the explosions behind him. The style is hyper-realistic digital painting with a gritty, textured feel, reminiscent of the official Warhammer 40,000 artwork by artists like Adrian Smith and John Blanche. Blending epic fantasy illustration with brutalist sci-fi realism. Volumetric lighting, atmospheric haze, and detailed particle effects (dust, sparks, embers).\nSteps: 9, Sampler: Euler, CFG scale: 0.0, Seed: 3298984, Size: 1472x1104, Model: Z-Image-Turbo, Version: Z-Image-Turbo v1.0, Source Identifier: Z-Image-Turbo API\nextraJsonMetaInfo: {\"ai_meta_prompt\": \"你是一位专业的图像生成提示词专家。\\n\\n用户要求： 奥斯塔特，战锤40k \\n请在生成的提示词中充分体现这些额外要求。\\n\\n请创作一个详细的图像生成提示词，要求：\\n\\n1. **主体描述**：根据用户要求描述主要内容\\n2. **细节刻画**：添加丰富的视觉细节\\n3. **场景与氛围**：描述合适的场景和氛围\\n4. **摄影/艺术风格**：高质量的视觉呈现风格\\n\\n请生成一个完整、详细、生动的提示词描述。只输出提示词内容，不要有任何其他文字，用户的要求优先级最高，优先满足。\", \"template_id\": \"normal\", \"additional_requirements\": \"奥斯塔特，战锤40k\"}",
+        "source_identifier": "Z-Image-Turbo API"
+      },
+      "sha256": "39e33cde965180b24ae21af8270940ff648aa737ffd9cc0fe9eac3c767e4e4f5",
+      "width": 1472
+    },
+    "qq350789505-800b547e1b-87ca-4c99-80de-ff5644298068.png": {
+      "bytes": 2022380,
+      "format": "PNG",
+      "height": 1024,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "7",
+          "Downcast alphas_cumprod": "True",
+          "Model": "sd_xl_base_1.0",
+          "Model hash": "31e35c80fc",
+          "Sampler": "DPM++ 2M SDE",
+          "Schedule type": "Karras",
+          "Seed": "2776216102",
+          "Size-1": "1024",
+          "Size-2": "1024",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "20",
+          "Version": "v1.9.4",
+          "final_height": 1024,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "score 9",
+          "score 8 up",
+          "score 7 up",
+          "break",
+          "art nouveau style pagan winter solstice celebration",
+          "brown rats wearing festive costumes playing musical instruments on a moonlit night",
+          "candles. rider waite tarot. vibrant",
+          "colorful",
+          "elegant",
+          "decorative",
+          "curvilinear forms",
+          "nature inspired",
+          "ornate",
+          "detailed",
+          "vintage illustration",
+          "cozy",
+          "wholesome"
+        ],
+        "raw_info": "score_9, score_8_up, score_7_up BREAK art nouveau style pagan winter solstice celebration, brown rats wearing festive costumes playing musical instruments on a moonlit night, candles. Rider-Waite Tarot. vibrant, colorful, elegant, decorative, curvilinear forms, nature-inspired, ornate, detailed, vintage illustration, cozy, wholesome\n\nNegative prompt: score_4, score_5 BREAK ugly, deformed, broken, noisy, blurry, low contrast, realism, photorealistic, modernist, minimalist, plain\nSteps: 20, Sampler: DPM++ 2M SDE, Schedule type: Karras, CFG scale: 7, Seed: 2776216102, Size: 1024x1024, Model hash: 31e35c80fc, Model: sd_xl_base_1.0, Downcast alphas_cumprod: True, Version: v1.9.4, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "3d09e55b7d532edddb7fbcd34d04cc3f6dafe9284bdef8d6b00c96eb21cf402c",
+      "width": 1024
+    },
+    "test-error/2023-04-01 15-27-21.png": {
+      "bytes": 1111114,
+      "format": "PNG",
+      "height": 1280,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "yoshino",
+              "value": 0.8
+            }
+          ],
+          "lyco": []
+        },
+        "meta": {
+          "AddNet Enabled": "True",
+          "AddNet Model 1": "yoshino(2a79aa5adc4a)",
+          "AddNet Module 1": "LoRA",
+          "AddNet Weight A 1": "0.8",
+          "AddNet Weight B 1": "0.8",
+          "CFG scale": "7",
+          "Denoising strength": "0.7",
+          "Hires upscale": "2",
+          "Hires upscaler": "Latent",
+          "Model": "Counterfeit-V2.5",
+          "Model hash": "bd83b90a2e",
+          "Sampler": "Euler a",
+          "Seed": "4014554903",
+          "Size-1": "384",
+          "Size-2": "640",
+          "Source Identifier": "Stable Diffusion web UI",
+          "Steps": "20",
+          "final_height": 1280,
+          "final_width": 768
+        },
+        "pos_prompt": [
+          "1girl",
+          "apron",
+          "ass",
+          "blush",
+          "breasts",
+          "brown hair",
+          "chopsticks",
+          "closed eyes",
+          "denim",
+          "eyebrows visible through hair",
+          "flying sweatdrops",
+          "gradient",
+          "gradient background",
+          "grey background",
+          "jeans",
+          "long hair",
+          "open mouth",
+          "pants",
+          "ribbed sweater",
+          "solo",
+          "speech bubble",
+          "sweater",
+          "turtleneck",
+          "turtleneck sweater"
+        ],
+        "raw_info": "1girl, apron, ass, blush, breasts, brown_hair, chopsticks, closed_eyes, denim, eyebrows_visible_through_hair, flying_sweatdrops, gradient, gradient_background, grey_background, jeans, long_hair, open_mouth, pants, ribbed_sweater, solo, speech_bubble, sweater, turtleneck, turtleneck_sweater\nNegative prompt: , (worst quality, low quality:1.3), (low quality, worst quality:1.4),multiple breasts,cat ears, (mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2) , black-white, bad anatomy, liquid body, liquid tongue, disfigured, malformed, mutated, anatomical nonsense, text font ui, error, malformed hands, long neck, blurred, lowers, lowres, bad anatomy, bad proportions, bad shadow, uncoordinated body, unnatural body, fused breasts, bad breasts, huge breasts, poorly drawn breasts, extra breasts, liquid breasts, heavy breasts, missing breasts, huge haunch, huge thighs, huge calf, bad hands, fused hand, missing hand, disappearing arms, disappearing thigh, disappearing calf, disappearing legs, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, missing animal ears, text, ui, error, missing fingers, missing limb, fused fingers, one hand with more than 5 fingers, one hand with less than 5 fingers, one hand with more than 5 digit, one hand with less than 5 digit, extra digit, fewer digits, fused digit, missing digit, bad digit, liquid digit, colorful tongue, black tongue, cropped, watermark, username, blurry, JPEG artifacts, signature, 3D, 3D game, 3D game scene, 3D character, malformed feet, extra feet, bad feet, poorly drawn feet, fused feet, missing feet, extra shoes, bad shoes, fused shoes, more than two shoes, poorly drawn shoes, bad gloves, poorly drawn gloves, fused gloves, bad cum, poorly drawn cum, fused cum, bad hairs, poorly drawn hairs, fused hairs, big muscles, ugly, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, malformed limbs, more than 2 nipples,, EasyNegative, (worst quality, low quality:1.3), (low quality, worst quality:1.4),multiple breasts, (mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2) , black-white, bad anatomy, liquid body, liquid tongue, disfigured, malformed, mutated, anatomical nonsense, text font ui, error, malformed hands, long neck, blurred, lowers, lowres, bad anatomy, bad proportions, bad shadow, uncoordinated body, unnatural body, fused breasts, bad breasts, huge breasts, poorly drawn breasts, extra breasts, liquid breasts, heavy breasts, missing breasts, huge haunch, huge thighs, huge calf, bad hands, fused hand, missing hand, disappearing arms, disappearing thigh, disappearing calf, disappearing legs, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, missing animal ears, text, ui, error, missing fingers, missing limb, fused fingers, one hand with more than 5 fingers, one hand with less than 5 fingers, one hand with more than 5 digit, one hand with less than 5 digit, extra digit, fewer digits, fused digit, missing digit, bad digit, liquid digit, colorful tongue, black tongue, cropped, watermark, username, blurry, JPEG artifacts, signature, 3D, 3D game, 3D game scene, 3D character, malformed feet, extra feet, bad feet, poorly drawn feet, fused feet, missing feet, extra shoes, bad shoes, fused shoes, more than two shoes, poorly drawn shoes, bad gloves, poorly drawn gloves, fused gloves, bad cum, poorly drawn cum, fused cum, bad hairs, poorly drawn hairs, fused hairs, big muscles, ugly, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, malformed limbs, more than 2 nipples,, EasyNegative, (worst quality, low quality:1.3), (low quality, worst quality:1.4),multiple breasts, (mutated hands and fingers:1.5 ), (long body :1.3), (mutation, poorly drawn :1.2) , black-white, bad anatomy, liquid body, liquid tongue, disfigured, malformed, mutated, anatomical nonsense, text font ui, error, malformed hands, long neck, blurred, lowers, lowres, bad anatomy, bad proportions, bad shadow, uncoordinated body, unnatural body, fused breasts, bad breasts, huge breasts, poorly drawn breasts, extra breasts, liquid breasts, heavy breasts, missing breasts, huge haunch, huge thighs, huge calf, bad hands, fused hand, missing hand, disappearing arms, disappearing thigh, disappearing calf, disappearing legs, fused ears, bad ears, poorly drawn ears, extra ears, liquid ears, heavy ears, missing ears, fused animal ears, bad animal ears, poorly drawn animal ears, extra animal ears, liquid animal ears, heavy animal ears, missing animal ears, text, ui, error, missing fingers, missing limb, fused fingers, one hand with more than 5 fingers, one hand with less than 5 fingers, one hand with more than 5 digit, one hand with less than 5 digit, extra digit, fewer digits, fused digit, missing digit, bad digit, liquid digit, colorful tongue, black tongue, cropped, watermark, username, blurry, JPEG artifacts, signature, 3D, 3D game, 3D game scene, 3D character, malformed feet, extra feet, bad feet, poorly drawn feet, fused feet, missing feet, extra shoes, bad shoes, fused shoes, more than two shoes, poorly drawn shoes, bad gloves, poorly drawn gloves, fused gloves, bad cum, poorly drawn cum, fused cum, bad hairs, poorly drawn hairs, fused hairs, big muscles, ugly, bad face, fused face, poorly drawn face, cloned face, big face, long face, bad eyes, fused eyes poorly drawn eyes, extra eyes, malformed limbs, more than 2 nipples,\nSteps: 20, Sampler: Euler a, CFG scale: 7, Seed: 4014554903, Size: 384x640, Model hash: bd83b90a2e, Model: Counterfeit-V2.5, Denoising strength: 0.7, Hires upscale: 2, Hires upscaler: Latent, AddNet Enabled: True, AddNet Module 1: LoRA, AddNet Model 1: yoshino(2a79aa5adc4a), AddNet Weight A 1: 0.8, AddNet Weight B 1: 0.8, Source Identifier: Stable Diffusion web UI",
+        "source_identifier": "Stable Diffusion web UI"
+      },
+      "sha256": "fad6abb923bc9207c5bd517a46714be5db40a31bdc608a2a1f51ac25a229f34b",
+      "width": 768
+    },
+    "test-error/2024-02-06_14-17-13_2846.png": {
+      "bytes": 1398872,
+      "format": "PNG",
+      "height": 896,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "sd_xl_offset_example-lora_1.0.safetensors : 0.1",
+              "value": 1
+            }
+          ]
+        },
+        "meta": {
+          "ADM Guidance": "(1.5， 0.8， 0.3)",
+          "Base Model": "juggernautXL_version6Rundiffusion.safetensors",
+          "Guidance Scale": "4",
+          "LoRA 1": "sd_xl_offset_example-lora_1.0.safetensors : 0.1",
+          "Model": "juggernautXL_version6Rundiffusion.safetensors",
+          "Performance": "Speed",
+          "Refiner Model": "None",
+          "Refiner Switch": "0.5",
+          "Resolution": "(1152， 896)",
+          "Sampler": "dpmpp_2m_sde_gpu",
+          "Scheduler": "karras",
+          "Seed": "4831570668625099226",
+          "Sharpness": "2",
+          "Size": "1152 *  896",
+          "Source Identifier": "Fooocus",
+          "Styles": "['Fooocus V2'， 'Fooocus Enhance'， 'Fooocus Sharp']",
+          "Version": "v2.1.864",
+          "final_height": 896,
+          "final_width": 1152
+        },
+        "pos_prompt": [
+          "a giant scifi space octopus"
+        ],
+        "raw_info": "a giant scifi space octopus\nNegative prompt: None\nSteps: Unknown , Source Identifier: Fooocus , Styles: ['Fooocus V2'， 'Fooocus Enhance'， 'Fooocus Sharp'], Performance: Speed, Resolution: (1152， 896), Sharpness: 2, Guidance Scale: 4, ADM Guidance: (1.5， 0.8， 0.3), Base Model: juggernautXL_version6Rundiffusion.safetensors, Refiner Model: None, Refiner Switch: 0.5, Sampler: dpmpp_2m_sde_gpu, Scheduler: karras, Seed: 4831570668625099226, LoRA 1: sd_xl_offset_example-lora_1.0.safetensors : 0.1, Version: v2.1.864,",
+        "source_identifier": "Fooocus"
+      },
+      "sha256": "a817e4fc7acedab78996212f581b927057564bfe99c11159e3242440fca8bd1f",
+      "width": 1152
+    },
+    "test-error/2024-02-06_14-17-19_7060.png": {
+      "bytes": 1450259,
+      "format": "PNG",
+      "height": 896,
+      "result": {
+        "extra": {
+          "lora": [
+            {
+              "name": "sd_xl_offset_example-lora_1.0.safetensors : 0.1",
+              "value": 1
+            }
+          ]
+        },
+        "meta": {
+          "ADM Guidance": "(1.5， 0.8， 0.3)",
+          "Base Model": "juggernautXL_version6Rundiffusion.safetensors",
+          "Guidance Scale": "4",
+          "LoRA 1": "sd_xl_offset_example-lora_1.0.safetensors : 0.1",
+          "Model": "juggernautXL_version6Rundiffusion.safetensors",
+          "Performance": "Speed",
+          "Refiner Model": "None",
+          "Refiner Switch": "0.5",
+          "Resolution": "(1152， 896)",
+          "Sampler": "dpmpp_2m_sde_gpu",
+          "Scheduler": "karras",
+          "Seed": "4831570668625099227",
+          "Sharpness": "2",
+          "Size": "1152 *  896",
+          "Source Identifier": "Fooocus",
+          "Styles": "['Fooocus V2'， 'Fooocus Enhance'， 'Fooocus Sharp']",
+          "Version": "v2.1.864",
+          "final_height": 896,
+          "final_width": 1152
+        },
+        "pos_prompt": [
+          "a giant scifi space octopus"
+        ],
+        "raw_info": "a giant scifi space octopus\nNegative prompt: None\nSteps: Unknown , Source Identifier: Fooocus , Styles: ['Fooocus V2'， 'Fooocus Enhance'， 'Fooocus Sharp'], Performance: Speed, Resolution: (1152， 896), Sharpness: 2, Guidance Scale: 4, ADM Guidance: (1.5， 0.8， 0.3), Base Model: juggernautXL_version6Rundiffusion.safetensors, Refiner Model: None, Refiner Switch: 0.5, Sampler: dpmpp_2m_sde_gpu, Scheduler: karras, Seed: 4831570668625099227, LoRA 1: sd_xl_offset_example-lora_1.0.safetensors : 0.1, Version: v2.1.864,",
+        "source_identifier": "Fooocus"
+      },
+      "sha256": "b757ed29dda6c3b92bbdf50713ae2199435a6ba91734cc8aaf86eb145b233168",
+      "width": 1152
+    },
+    "test-error/湖光里0.jpg": {
+      "bytes": 583758,
+      "format": "JPEG",
+      "height": 1862,
+      "result": {
+        "extra": {},
+        "meta": {
+          "final_height": 1862,
+          "final_width": 3132
+        },
+        "pos_prompt": [],
+        "raw_info": "",
+        "source_identifier": null
+      },
+      "sha256": "35af80720cab36716f559260e8790dc2919fbf0cbebacb57b0976c3bb3726cdc",
+      "width": 3132
+    }
+  },
+  "iib": {
+    "commit": "cf3bf083fcc0a48e213fa65ec7f444887173ca20",
+    "ref": "origin/main",
+    "repository": "git@github.com:zanllp/infinite-image-browsing.git",
+    "worktree_dirty": false
+  },
+  "parser_options": {
+    "extract_all_comfyui_prompts": false,
+    "include_plugins": false,
+    "stealth_parser": false
+  },
+  "schema_version": 1
+}

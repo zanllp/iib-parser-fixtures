@@ -1,0 +1,34 @@
+name: generate-parser-json
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out test set
+        uses: actions/checkout@v4
+
+      - name: Check out IIB main
+        uses: actions/checkout@v4
+        with:
+          repository: zanllp/infinite-image-browsing
+          ref: main
+          path: .upstream
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install project dependencies
+        run: python -m pip install .
+
+      - name: Run harness unit tests
+        run: python -m unittest discover -s tests -p 'test_*.py'
+
+      - name: Generate parser JSON
+        run: python -m iib_parser_fixtures --iib-root .upstream --output "$RUNNER_TEMP/iib-main.json"

@@ -1,0 +1,3 @@
+Silhouette Art, hyperrealistic art, __lighting__, __composition__, __time__
+Negative prompt: low quality
+Steps: 25, CFG scale: 7, Seed: 387840411, Template: "Silhouette Art, hyperrealistic art, __lighting__, __composition__, __time__", Negative Template: "low quality"

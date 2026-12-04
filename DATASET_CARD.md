@@ -1,0 +1,47 @@
+# Dataset Card
+
+## Purpose
+
+Regression fixtures for Infinite Image Browsing metadata parsing.
+
+## Contents
+
+- 48 images under `fixtures/images/`
+- PNG: 23, JPEG: 14, WebP: 6, AVIF: 5
+- 46 unique image binaries; two duplicate pairs preserve distinct original paths
+- Two `.txt` generation-info sidecars
+- `test-error/log.html`, required by IIB's `FooocusParser`
+
+## Source coverage
+
+| Source | Fixtures |
+| --- | ---: |
+| ComfyUI | 19 |
+| Stable Diffusion WebUI | 17 |
+| StableSwarmUI | 4 |
+| Fooocus | 2 |
+| NovelAI | 1 |
+| InvokeAI | 1 |
+| Z-Image-Turbo API | 1 |
+| No source identified | 3 |
+
+## New parser cases
+
+- Dynamic Prompts `Template` and `Negative Template`
+- `.txt` generation-info fallback
+- LyCORIS `<lyco:...>` extraction
+- `extraJsonMetaInfo` fields
+- Postprocess-only metadata
+- Z-Image-Turbo API metadata
+
+Existing coverage includes ComfyUI workflows, custom samplers, Image Saver, wildcard nodes, Fooocus HTML logs, LoRA extraction, PNG text chunks, EXIF/XMP, WebP, and AVIF.
+
+## JSON
+
+`baseline/iib-main.json` is the direct output of IIB's parser against a clean `origin/main` checkout.
+
+## Limitations
+
+- This is a regression snapshot, not a correctness specification.
+- The original corpus is not exhaustively content-rated.
+- Some prompts reference third-party material or contain sensitive terms.
