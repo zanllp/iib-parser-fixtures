@@ -4,7 +4,7 @@
     "pillow_avif_plugin": "1.5.2",
     "python": "3.12.4"
   },
-  "fixture_count": 48,
+  "fixture_count": 50,
   "fixtures": {
     "1307001-1girl,kita ikuyo, bocchi the rock!,wat-noobaiXLNAIXL_vPred10Version.png": {
       "bytes": 2665236,
@@ -2103,6 +2103,114 @@
         "source_identifier": "Stable Diffusion web UI"
       },
       "sha256": "3c5b74a2efe671867309ff088e190941beed3291b705af0bf6fa00a8dd40cd2c",
+      "width": 1024
+    },
+    "parser-cases/civitai-workflows/legendaer-advanced-v40.png": {
+      "bytes": 2653150,
+      "format": "PNG",
+      "height": 1536,
+      "result": {
+        "extra": {
+          "civitai_resources": [
+            {
+              "air": "urn:air:sdxl:checkpoint:civitai:795765@889818",
+              "modelName": "Illustrious-XL",
+              "modelVersionId": 889818,
+              "modelVersionName": "v0.1",
+              "type": "checkpoint"
+            }
+          ],
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "6.0",
+          "Civitai resources": "[{\"modelName\":\"Illustrious-XL\",\"modelVersionName\":\"v0.1\",\"modelVersionId\":889818,\"type\":\"checkpoint\",\"air\":\"urn:air:sdxl:checkpoint:civitai:795765@889818\"}]",
+          "Clip skip": "2",
+          "Model": "Illustrious-XL-v0.1",
+          "Sampler": "euler_ancestral",
+          "Schedule type": "normal",
+          "Seed": "0",
+          "Size-1": "1024",
+          "Size-2": "1536",
+          "Source Identifier": "ComfyUI",
+          "Steps": "28",
+          "final_height": 1536,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "masterpiece",
+          "best quality",
+          "amazing quality",
+          "absurdres",
+          "1girl",
+          "solo",
+          "adult",
+          "short brown hair",
+          "brown eyes",
+          "floral yukata",
+          "summer festival at night",
+          "paper lanterns",
+          "fireworks in the sky",
+          "holding a goldfish bag",
+          "smile",
+          "looking at viewer",
+          "upper body"
+        ],
+        "raw_info": "masterpiece, best quality, amazing quality, absurdres,\n1girl, solo, adult, short brown hair, brown eyes, floral yukata, summer festival at night, paper lanterns, fireworks in the sky, holding a goldfish bag, smile, looking at viewer, upper body\nNegative prompt: bad quality, worst quality, worst detail, sketch, bad hands, bad anatomy, deformed, artist name, watermark, signature, patreon, twitter username, nsfw, cleavage, child, loli\nSteps: 28, Sampler: euler_ancestral, Schedule type: normal, CFG scale: 6.0, Seed: 0, Size: 1024x1536, Model: Illustrious-XL-v0.1, Clip skip: 2, Civitai resources: \"[{\\\"modelName\\\":\\\"Illustrious-XL\\\",\\\"modelVersionName\\\":\\\"v0.1\\\",\\\"modelVersionId\\\":889818,\\\"type\\\":\\\"checkpoint\\\",\\\"air\\\":\\\"urn:air:sdxl:checkpoint:civitai:795765@889818\\\"}]\", Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "2ad86f776410e33a46acba51d603377afcc5dd4c0c62a95f709f24915c5c4e95",
+      "width": 1024
+    },
+    "parser-cases/civitai-workflows/legendaer-basic-v40.png": {
+      "bytes": 2250538,
+      "format": "PNG",
+      "height": 1536,
+      "result": {
+        "extra": {
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "6.0",
+          "Clip skip": "2",
+          "Model": "Illustrious-XL-v0.1",
+          "Sampler": "euler_ancestral",
+          "Schedule type": "normal",
+          "Seed": "0",
+          "Size-1": "1024",
+          "Size-2": "1536",
+          "Source Identifier": "ComfyUI",
+          "Steps": "28",
+          "final_height": 1536,
+          "final_width": 1024
+        },
+        "pos_prompt": [
+          "masterpiece",
+          "best quality",
+          "amazing quality",
+          "absurdres",
+          "1girl",
+          "solo",
+          "adult",
+          "long silver hair",
+          "blue eyes",
+          "white sundress",
+          "straw hat",
+          "standing in a sunflower field",
+          "summer",
+          "blue sky",
+          "white clouds",
+          "wind",
+          "smile",
+          "looking at viewer",
+          "upper body"
+        ],
+        "raw_info": "masterpiece, best quality, amazing quality, absurdres,\n1girl, solo, adult, long silver hair, blue eyes, white sundress, straw hat, standing in a sunflower field, summer, blue sky, white clouds, wind, smile, looking at viewer, upper body\nNegative prompt: bad quality, worst quality, worst detail, sketch, bad hands, bad anatomy, deformed, artist name, watermark, signature, patreon, twitter username, nsfw, cleavage, child, loli\nSteps: 28, Sampler: euler_ancestral, Schedule type: normal, CFG scale: 6.0, Seed: 0, Size: 1024x1536, Model: Illustrious-XL-v0.1, Clip skip: 2, Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "c1a93cb97f8a510b8f2fbe01120930aa1364c524411dac405b2adbde081776b7",
       "width": 1024
     },
     "parser-cases/dynamic-prompts/Incorrect Dynamic Prompts template parsing.jpg": {
