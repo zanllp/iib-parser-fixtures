@@ -1090,21 +1090,26 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "",
-          "pos_prompt_raw": "brain made of marbles"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "checkpoints/flux1-dev-fp8.safetensors",
+          "CFG scale": "1.0",
+          "Model": "flux1-dev-fp8",
           "Sampler": "euler",
+          "Schedule type": "normal",
+          "Seed": "381993445752116",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 20,
+          "Steps": "20",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "brain made of marbles"
         ],
-        "raw_info": "brain made of marbles\nNegative prompt: \nSteps: 20, Sampler: euler, Model: checkpoints/flux1-dev-fp8.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "brain made of marbles\nSteps: 20, Sampler: euler, Schedule type: normal, CFG scale: 1.0, Seed: 381993445752116, Size: 1024x1024, Model: flux1-dev-fp8, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "16d2aa8a900bda4137a0d2931bc8d14894565651eb96b468b007a189086c40ba",
@@ -1116,21 +1121,26 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "",
-          "pos_prompt_raw": "an apple II computer made of marbles"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "checkpoints/flux1-dev-fp8.safetensors",
+          "CFG scale": "1.0",
+          "Model": "flux1-dev-fp8",
           "Sampler": "euler",
+          "Schedule type": "normal",
+          "Seed": "584484593814951",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 20,
+          "Steps": "20",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "an apple ii computer made of marbles"
         ],
-        "raw_info": "an apple II computer made of marbles\nNegative prompt: \nSteps: 20, Sampler: euler, Model: checkpoints/flux1-dev-fp8.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "an apple II computer made of marbles\nSteps: 20, Sampler: euler, Schedule type: normal, CFG scale: 1.0, Seed: 584484593814951, Size: 1024x1024, Model: flux1-dev-fp8, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "e290d456c80cfe4761ea1b12201702f4cf6e455390eb9e09a9675c6ee514118a",
@@ -1142,21 +1152,26 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "",
-          "pos_prompt_raw": "a small blue marble surrounded by moss of various colors"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "checkpoints/flux1-dev-fp8.safetensors",
+          "CFG scale": "1.0",
+          "Model": "flux1-dev-fp8",
           "Sampler": "euler",
+          "Schedule type": "normal",
+          "Seed": "457091391429082",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 20,
+          "Steps": "20",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "a small blue marble surrounded by moss of various colors"
         ],
-        "raw_info": "a small blue marble surrounded by moss of various colors\nNegative prompt: \nSteps: 20, Sampler: euler, Model: checkpoints/flux1-dev-fp8.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "a small blue marble surrounded by moss of various colors\nSteps: 20, Sampler: euler, Schedule type: normal, CFG scale: 1.0, Seed: 457091391429082, Size: 1024x1024, Model: flux1-dev-fp8, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "4d6ad222f3cc8e6baeaa5c62194c28dc34301da7c2fb0efbcfbbbca1a3c0401f",
@@ -1168,21 +1183,26 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "",
-          "pos_prompt_raw": "Giralda in miro style"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "sd3.5_large_fp8_scaled.safetensors",
+          "CFG scale": "5.45",
+          "Model": "sd3.5_large_fp8_scaled",
           "Sampler": "euler",
+          "Schedule type": "normal",
+          "Seed": "5695908013370126",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 20,
+          "Steps": "20",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "giralda in miro style"
         ],
-        "raw_info": "Giralda in miro style\nNegative prompt: \nSteps: 20, Sampler: euler, Model: sd3.5_large_fp8_scaled.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "Giralda in miro style\nSteps: 20, Sampler: euler, Schedule type: normal, CFG scale: 5.45, Seed: 5695908013370126, Size: 1024x1024, Model: sd3.5_large_fp8_scaled, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "b871c05b319afe8583329775eb74dfce9637a43ce6d1e4ecec6176fd90fa469c",
@@ -1228,14 +1248,18 @@
       "height": 1728,
       "result": {
         "extra": {
-          "neg_prompt_raw": "menstruation, menstral bleed, blood, wedgie, long torso,2navels,worst quality,normal quality,monochrome,rough sketch,bad anatomy, fewer digits,extra digits,text,embedding:unaestheticXL_AYv1, loli,",
-          "pos_prompt_raw": "(mature female, middle age, MILF, voluptuous:1.1), (black hair, single low-braided long hair, hair over shoulder, under-rim eyewear:1.1), (medium breasts), (qipao:1), \n(smiling, embarrassed, half-closed eyes, sexual meanings:0.4), \n(blush, hetero, closed eyes, breast grab, grabbing, breasts, sitting, closed mouth, grabbing from behind, solo focus, indoors, from above, sweat,:0.9),\nbed sheet, night, \n\ncovered nipples, wet crotch, \nuncensored, nsfw,\nabsurdres, \nbest quality,masterpiece,amazing quality,"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "aiponyanime_v2.safetensors",
+          "CFG scale": "8.0",
+          "Clip skip": "2",
+          "Model": "aiponyanime_v2",
           "Sampler": "euler_ancestral",
+          "Schedule type": "karras",
+          "Seed": "461723714962261",
           "Source Identifier": "ComfyUI",
-          "Steps": 34,
+          "Steps": "34",
           "final_height": 1728,
           "final_width": 1184
         },
@@ -1278,7 +1302,7 @@
           "masterpiece",
           "amazing quality"
         ],
-        "raw_info": "(mature female, middle age, MILF, voluptuous:1.1), (black hair, single low-braided long hair, hair over shoulder, under-rim eyewear:1.1), (medium breasts), (qipao:1), \n(smiling, embarrassed, half-closed eyes, sexual meanings:0.4), \n(blush, hetero, closed eyes, breast grab, grabbing, breasts, sitting, closed mouth, grabbing from behind, solo focus, indoors, from above, sweat,:0.9),\nbed sheet, night, \n\ncovered nipples, wet crotch, \nuncensored, nsfw,\nabsurdres, \nbest quality,masterpiece,amazing quality,\nNegative prompt: menstruation, menstral bleed, blood, wedgie, long torso,2navels,worst quality,normal quality,monochrome,rough sketch,bad anatomy, fewer digits,extra digits,text,embedding:unaestheticXL_AYv1, loli,\nSteps: 34, Sampler: euler_ancestral, Model: aiponyanime_v2.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "(mature female, middle age, MILF, voluptuous:1.1), (black hair, single low-braided long hair, hair over shoulder, under-rim eyewear:1.1), (medium breasts), (qipao:1), \n(smiling, embarrassed, half-closed eyes, sexual meanings:0.4), \n(blush, hetero, closed eyes, breast grab, grabbing, breasts, sitting, closed mouth, grabbing from behind, solo focus, indoors, from above, sweat,:0.9),\nbed sheet, night, \n\ncovered nipples, wet crotch, \nuncensored, nsfw,\nabsurdres, \nbest quality,masterpiece,amazing quality,\nNegative prompt: menstruation, menstral bleed, blood, wedgie, long torso,2navels,worst quality,normal quality,monochrome,rough sketch,bad anatomy, fewer digits,extra digits,text,embedding:unaestheticXL_AYv1, loli,\nSteps: 34, Sampler: euler_ancestral, Schedule type: karras, CFG scale: 8.0, Seed: 461723714962261, Model: aiponyanime_v2, Clip skip: 2, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "626f265e1a1720d4d6ed26ab4d17eb36db5208dc2cc2a8ad592b04bffc0cf2de",
@@ -1290,14 +1314,18 @@
       "height": 1728,
       "result": {
         "extra": {
-          "neg_prompt_raw": "cameltoe, pussy, highleg, menstruation, menstral bleed, blood, wedgie, long torso,2navels,worst quality,normal quality,monochrome,rough sketch,bad anatomy, fewer digits,extra digits,text,embedding:unaestheticXL_AYv1, loli,",
-          "pos_prompt_raw": "(mature female, middle age, MILF, voluptuous:1.1), (black hair, single low-braided long hair, hair over shoulder, under-rim eyewear:1.1), (medium breasts), (one-piece swimsuit:1), \n(gentle smile, half-closed eyes, orgasm, blush, :0.4), \n(straddling, from below, ground level view, spread legs, standing, crotch stain, crotch focus, crotch close-up, straddling over viewer, arms behind back:0.9),\nbed sheet, night, \n\ncovered nipples, \nuncensored, nsfw,\nabsurdres, \nbest quality,masterpiece,amazing quality,"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "aiponyanime_v2.safetensors",
+          "CFG scale": "8.0",
+          "Clip skip": "2",
+          "Model": "aiponyanime_v2",
           "Sampler": "euler_ancestral",
+          "Schedule type": "karras",
+          "Seed": "461723714962380",
           "Source Identifier": "ComfyUI",
-          "Steps": 34,
+          "Steps": "34",
           "final_height": 1728,
           "final_width": 1184
         },
@@ -1336,7 +1364,7 @@
           "masterpiece",
           "amazing quality"
         ],
-        "raw_info": "(mature female, middle age, MILF, voluptuous:1.1), (black hair, single low-braided long hair, hair over shoulder, under-rim eyewear:1.1), (medium breasts), (one-piece swimsuit:1), \n(gentle smile, half-closed eyes, orgasm, blush, :0.4), \n(straddling, from below, ground level view, spread legs, standing, crotch stain, crotch focus, crotch close-up, straddling over viewer, arms behind back:0.9),\nbed sheet, night, \n\ncovered nipples, \nuncensored, nsfw,\nabsurdres, \nbest quality,masterpiece,amazing quality,\nNegative prompt: cameltoe, pussy, highleg, menstruation, menstral bleed, blood, wedgie, long torso,2navels,worst quality,normal quality,monochrome,rough sketch,bad anatomy, fewer digits,extra digits,text,embedding:unaestheticXL_AYv1, loli,\nSteps: 34, Sampler: euler_ancestral, Model: aiponyanime_v2.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "(mature female, middle age, MILF, voluptuous:1.1), (black hair, single low-braided long hair, hair over shoulder, under-rim eyewear:1.1), (medium breasts), (one-piece swimsuit:1), \n(gentle smile, half-closed eyes, orgasm, blush, :0.4), \n(straddling, from below, ground level view, spread legs, standing, crotch stain, crotch focus, crotch close-up, straddling over viewer, arms behind back:0.9),\nbed sheet, night, \n\ncovered nipples, \nuncensored, nsfw,\nabsurdres, \nbest quality,masterpiece,amazing quality,\nNegative prompt: cameltoe, pussy, highleg, menstruation, menstral bleed, blood, wedgie, long torso,2navels,worst quality,normal quality,monochrome,rough sketch,bad anatomy, fewer digits,extra digits,text,embedding:unaestheticXL_AYv1, loli,\nSteps: 34, Sampler: euler_ancestral, Schedule type: karras, CFG scale: 8.0, Seed: 461723714962380, Model: aiponyanime_v2, Clip skip: 2, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "9ec28fe81152afed9f8ce13f8c20d697a369a6ad06cea2557902c67654fcb6eb",
@@ -1348,21 +1376,31 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "",
-          "pos_prompt_raw": "many little bart simpsons swiming inside a pint glass of beer"
+          "lora": [
+            {
+              "name": "paradiffflux",
+              "value": 1.0
+            }
+          ],
+          "lyco": []
         },
         "meta": {
-          "Model": null,
+          "CFG scale": "1.0",
+          "Model": "flux1-dev-fp8",
           "Sampler": "euler",
+          "Schedule type": "normal",
+          "Seed": "953911527953538",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 20,
+          "Steps": "20",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "many little bart simpsons swiming inside a pint glass of beer"
         ],
-        "raw_info": "many little bart simpsons swiming inside a pint glass of beer\nNegative prompt: \nSteps: 20, Sampler: euler, Model: None, Source Identifier: ComfyUI",
+        "raw_info": "many little bart simpsons swiming inside a pint glass of beer <lora:paradiffflux:1>\nSteps: 20, Sampler: euler, Schedule type: normal, CFG scale: 1.0, Seed: 953911527953538, Size: 1024x1024, Model: flux1-dev-fp8, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "7c0df75c16bf314c116e1baf6582d725aa8c1bfe8a4b8966b7ae6ecdc3138481",
@@ -1374,21 +1412,26 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "",
-          "pos_prompt_raw": "Giralda in miro style"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "sd3.5_large_fp8_scaled.safetensors",
+          "CFG scale": "5.45",
+          "Model": "sd3.5_large_fp8_scaled",
           "Sampler": "euler",
+          "Schedule type": "normal",
+          "Seed": "5695908013370126",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 20,
+          "Steps": "20",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "giralda in miro style"
         ],
-        "raw_info": "Giralda in miro style\nNegative prompt: \nSteps: 20, Sampler: euler, Model: sd3.5_large_fp8_scaled.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "Giralda in miro style\nSteps: 20, Sampler: euler, Schedule type: normal, CFG scale: 5.45, Seed: 5695908013370126, Size: 1024x1024, Model: sd3.5_large_fp8_scaled, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "b871c05b319afe8583329775eb74dfce9637a43ce6d1e4ecec6176fd90fa469c",
@@ -1400,21 +1443,26 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "",
-          "pos_prompt_raw": "an apple II computer made of marbles"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "checkpoints/flux1-dev-fp8.safetensors",
+          "CFG scale": "1.0",
+          "Model": "flux1-dev-fp8",
           "Sampler": "euler",
+          "Schedule type": "normal",
+          "Seed": "584484593814951",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 20,
+          "Steps": "20",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "an apple ii computer made of marbles"
         ],
-        "raw_info": "an apple II computer made of marbles\nNegative prompt: \nSteps: 20, Sampler: euler, Model: checkpoints/flux1-dev-fp8.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "an apple II computer made of marbles\nSteps: 20, Sampler: euler, Schedule type: normal, CFG scale: 1.0, Seed: 584484593814951, Size: 1024x1024, Model: flux1-dev-fp8, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "e290d456c80cfe4761ea1b12201702f4cf6e455390eb9e09a9675c6ee514118a",
@@ -1534,24 +1582,26 @@
       "height": 840,
       "result": {
         "extra": {
+          "hashes": {
+            "model": "498267e175",
+            "vae": "2fc39d3135"
+          },
           "lora": [],
-          "lyco": []
+          "lyco": [],
+          "model_hash": "498267e175"
         },
         "meta": {
           "CFG scale": "1.0",
-          "Hashes": "{\"model\": \"498267e175\"",
-          "Model": "2dn_illustV2",
+          "Hashes": "{\"model\":\"498267e175\",\"vae\":\"2fc39d3135\"}",
+          "Model": "krea2_turbo_int8_convrot",
           "Model hash": "498267e175",
-          "Sampler": "er_sde_beta",
+          "Sampler": "er_sde",
+          "Schedule type": "beta",
           "Seed": "886856630138500",
           "Size-1": "1256",
           "Size-2": "840",
           "Source Identifier": "ComfyUI",
           "Steps": "8",
-          "TI hashes": "",
-          "VAE": "wan_2.1_vae",
-          "VAE hash": "2fc39d3135",
-          "Version": "ComfyUI",
           "final_height": 840,
           "final_width": 1256
         },
@@ -1576,7 +1626,7 @@
           "high iso noise",
           "direct on camera flash."
         ],
-        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds., <lora:Krea2/styles/RealisticSnapshotKrea2: 0.7> , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nNegative prompt: \nSteps: 8, Sampler: er_sde_beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model hash: 498267e175, Model: 2dn_illustV2, VAE hash: 2fc39d3135, VAE: wan_2.1_vae, TI hashes: \"\", Version: ComfyUI, Hashes: {\"model\": \"498267e175\", \"vae\": \"2fc39d3135\"}, Source Identifier: ComfyUI",
+        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds., <lora:Krea2/styles/RealisticSnapshotKrea2: 0.7> , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nSteps: 8, Sampler: er_sde, Schedule type: beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model hash: 498267e175, Model: krea2_turbo_int8_convrot, Hashes: \"{\\\"model\\\":\\\"498267e175\\\",\\\"vae\\\":\\\"2fc39d3135\\\"}\", Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "9cfc97a802a0714fbdf48810c468a578466cd531bdda2d6af797dae6021aa06b",
@@ -1588,23 +1638,30 @@
       "height": 840,
       "result": {
         "extra": {
+          "civitai_resources": [
+            {
+              "air": "urn:air:krea2:lora:civitai:2268008@3084537",
+              "modelName": "Realistic Snapshot (Z-Image-Turbo + Krea 2)",
+              "versionName": "Krea2 (v0.5)",
+              "weight": 0.7
+            }
+          ],
           "lora": [],
           "lyco": []
         },
         "meta": {
           "CFG scale": "1.0",
-          "Civitai resources": "[{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\"",
-          "Model": "krea2",
-          "Sampler": "er_sde_beta",
+          "Civitai resources": "[{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\",\"versionName\":\"Krea2 (v0.5)\",\"weight\":0.7,\"air\":\"urn:air:krea2:lora:civitai:2268008@3084537\"}]",
+          "Model": "krea2_turbo_int8_convrot",
+          "Sampler": "er_sde",
+          "Schedule type": "beta",
           "Seed": "886856630138500",
           "Size-1": "1256",
           "Size-2": "840",
           "Source Identifier": "ComfyUI",
           "Steps": "8",
-          "Version": "ComfyUI",
           "final_height": 840,
-          "final_width": 1256,
-          "urn": "air:krea2:lora:civitai:2268008@3084537\"}]"
+          "final_width": 1256
         },
         "pos_prompt": [
           "an amateur digital photograph captures a small dachshund fast asleep",
@@ -1620,13 +1677,14 @@
           "cloud like textures. the lighting is natural and bright",
           "emphasizing the shimmering quality of the fur and the soft",
           "diffused edges of the colorful candy clouds.",
+          "<lora",
           "amateur digital snapshot",
           "candid",
           "smartphone capture",
           "high iso noise",
           "direct on camera flash."
         ],
-        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds.,  , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nNegative prompt: \nSteps: 8, Sampler: er_sde_beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model: krea2, Version: ComfyUI, Civitai resources: [{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\",\"versionName\":\"Krea2 (v0.5)\",\"weight\":0.7,\"air\":\"urn:air:krea2:lora:civitai:2268008@3084537\"}], Source Identifier: ComfyUI",
+        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds., <lora:Krea2/styles/RealisticSnapshotKrea2: 0.7> , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nSteps: 8, Sampler: er_sde, Schedule type: beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model: krea2_turbo_int8_convrot, Civitai resources: \"[{\\\"modelName\\\":\\\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\\\",\\\"versionName\\\":\\\"Krea2 (v0.5)\\\",\\\"weight\\\":0.7,\\\"air\\\":\\\"urn:air:krea2:lora:civitai:2268008@3084537\\\"}]\", Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "9650ef47b588f377189451272b7cf83a99f8e427e2e2439014fc8404fedfef69",
@@ -1643,18 +1701,16 @@
         },
         "meta": {
           "CFG scale": "1.0",
-          "Civitai resources": "[{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\"",
-          "Model": "krea2",
-          "Sampler": "er_sde_beta",
+          "Model": "krea2_turbo_int8_convrot",
+          "Sampler": "er_sde",
+          "Schedule type": "beta",
           "Seed": "886856630138500",
           "Size-1": "1256",
           "Size-2": "840",
           "Source Identifier": "ComfyUI",
           "Steps": "8",
-          "Version": "ComfyUI",
           "final_height": 840,
-          "final_width": 1256,
-          "urn": "air:krea2:lora:civitai:2268008@3084537\"}]"
+          "final_width": 1256
         },
         "pos_prompt": [
           "an amateur digital photograph captures a small dachshund fast asleep",
@@ -1670,13 +1726,14 @@
           "cloud like textures. the lighting is natural and bright",
           "emphasizing the shimmering quality of the fur and the soft",
           "diffused edges of the colorful candy clouds.",
+          "<lora",
           "amateur digital snapshot",
           "candid",
           "smartphone capture",
           "high iso noise",
           "direct on camera flash."
         ],
-        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds.,  , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nNegative prompt: \nSteps: 8, Sampler: er_sde_beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model: krea2, Version: ComfyUI, Civitai resources: [{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\",\"versionName\":\"Krea2 (v0.5)\",\"weight\":0.7,\"air\":\"urn:air:krea2:lora:civitai:2268008@3084537\"}], Source Identifier: ComfyUI",
+        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds., <lora:Krea2/styles/RealisticSnapshotKrea2: 0.7> , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nSteps: 8, Sampler: er_sde, Schedule type: beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model: krea2_turbo_int8_convrot, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "4734ba2f764065e0336df63fd4cff01b896e402cb28dc21e5be297f0907243ce",
@@ -1693,18 +1750,16 @@
         },
         "meta": {
           "CFG scale": "1.0",
-          "Civitai resources": "[{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\"",
-          "Model": "krea2",
-          "Sampler": "er_sde_beta",
+          "Model": "krea2_turbo_int8_convrot",
+          "Sampler": "er_sde",
+          "Schedule type": "beta",
           "Seed": "886856630138500",
           "Size-1": "1256",
           "Size-2": "840",
           "Source Identifier": "ComfyUI",
           "Steps": "8",
-          "Version": "ComfyUI",
           "final_height": 840,
-          "final_width": 1256,
-          "urn": "air:krea2:lora:civitai:2268008@3084537\"}]"
+          "final_width": 1256
         },
         "pos_prompt": [
           "an amateur digital photograph captures a small dachshund fast asleep",
@@ -1720,13 +1775,14 @@
           "cloud like textures. the lighting is natural and bright",
           "emphasizing the shimmering quality of the fur and the soft",
           "diffused edges of the colorful candy clouds.",
+          "<lora",
           "amateur digital snapshot",
           "candid",
           "smartphone capture",
           "high iso noise",
           "direct on camera flash."
         ],
-        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds.,  , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nNegative prompt: \nSteps: 8, Sampler: er_sde_beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model: krea2, Version: ComfyUI, Civitai resources: [{\"modelName\":\"Realistic Snapshot (Z-Image-Turbo + Krea 2)\",\"versionName\":\"Krea2 (v0.5)\",\"weight\":0.7,\"air\":\"urn:air:krea2:lora:civitai:2268008@3084537\"}], Source Identifier: ComfyUI",
+        "raw_info": "An amateur digital photograph captures a small dachshund fast asleep, nestled deeply within a soft, voluminous cloud of pastel cotton candy floating in the sky. The scene is set during a vibrant sunrise, with warm, golden light breaking through the horizon and glistening brilliantly off the dog's short, smooth fur. The surrounding cotton candy clouds are rendered in a palette of powdery pinks, soft blues, and pale purples, creating a dreamy and ethereal atmosphere. The composition is a close-up shot, focusing on the peaceful expression of the sleeping dachshund amidst the sugary, cloud-like textures. The lighting is natural and bright, emphasizing the shimmering quality of the fur and the soft, diffused edges of the colorful candy clouds., <lora:Krea2/styles/RealisticSnapshotKrea2: 0.7> , amateur digital snapshot, candid, smartphone capture, high ISO noise, direct on-camera flash.\nSteps: 8, Sampler: er_sde, Schedule type: beta, CFG scale: 1.0, Seed: 886856630138500, Size: 1256x840, Model: krea2_turbo_int8_convrot, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "1556187d5b1005401aa3b334aa7494d91f8a5634ee5ae8dfd8e26277a6ba84ad",
@@ -1738,14 +1794,19 @@
       "height": 512,
       "result": {
         "extra": {
-          "neg_prompt_raw": "text, watermark",
-          "pos_prompt_raw": "beautiful scenery nature glass bottle landscape, , purple galaxy bottle,"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "v1-5-pruned-emaonly-fp16.safetensors",
+          "CFG scale": "8.0",
+          "Model": "v1-5-pruned-emaonly-fp16",
           "Sampler": "euler",
+          "Schedule type": "normal",
+          "Seed": "201381991417640",
+          "Size-1": "512",
+          "Size-2": "512",
           "Source Identifier": "ComfyUI",
-          "Steps": 20,
+          "Steps": "20",
           "final_height": 512,
           "final_width": 512
         },
@@ -1753,7 +1814,7 @@
           "beautiful scenery nature glass bottle landscape",
           "purple galaxy bottle"
         ],
-        "raw_info": "beautiful scenery nature glass bottle landscape, , purple galaxy bottle,\nNegative prompt: text, watermark\nSteps: 20, Sampler: euler, Model: v1-5-pruned-emaonly-fp16.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "beautiful scenery nature glass bottle landscape, , purple galaxy bottle,\nNegative prompt: text, watermark\nSteps: 20, Sampler: euler, Schedule type: normal, CFG scale: 8.0, Seed: 201381991417640, Size: 512x512, Model: v1-5-pruned-emaonly-fp16, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "a690987fe4128a8ef3cac671436eb9e3ba7690699b040a18fa2b5bce6473597f",
@@ -1765,14 +1826,19 @@
       "height": 512,
       "result": {
         "extra": {
-          "neg_prompt_raw": "text, watermark",
-          "pos_prompt_raw": "beautiful scenery nature glass bottle landscape, , purple galaxy bottle,"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "v1-5-pruned-emaonly-fp16.safetensors",
+          "CFG scale": "8.0",
+          "Model": "v1-5-pruned-emaonly-fp16",
           "Sampler": "euler",
+          "Schedule type": "normal",
+          "Seed": "201381991417640",
+          "Size-1": "512",
+          "Size-2": "512",
           "Source Identifier": "ComfyUI",
-          "Steps": 20,
+          "Steps": "20",
           "final_height": 512,
           "final_width": 512
         },
@@ -1780,7 +1846,7 @@
           "beautiful scenery nature glass bottle landscape",
           "purple galaxy bottle"
         ],
-        "raw_info": "beautiful scenery nature glass bottle landscape, , purple galaxy bottle,\nNegative prompt: text, watermark\nSteps: 20, Sampler: euler, Model: v1-5-pruned-emaonly-fp16.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "beautiful scenery nature glass bottle landscape, , purple galaxy bottle,\nNegative prompt: text, watermark\nSteps: 20, Sampler: euler, Schedule type: normal, CFG scale: 8.0, Seed: 201381991417640, Size: 512x512, Model: v1-5-pruned-emaonly-fp16, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "ca23613a1b08651c5ad74a35f984dd73adf2780dceaa722b367e5e618916ef88",
@@ -1809,21 +1875,26 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "",
-          "pos_prompt_raw": "a breathtaking photo"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "flux-2-klein-9b-fp8.safetensors",
+          "CFG scale": "1.0",
+          "Model": "flux-2-klein-9b-fp8",
           "Sampler": "linear/euler",
+          "Schedule type": "beta57",
+          "Seed": "0",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 4,
+          "Steps": "4",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "a breathtaking photo"
         ],
-        "raw_info": "a breathtaking photo\nNegative prompt: \nSteps: 4, Sampler: linear/euler, Model: flux-2-klein-9b-fp8.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "a breathtaking photo\nSteps: 4, Sampler: linear/euler, Schedule type: beta57, CFG scale: 1.0, Seed: 0, Size: 1024x1024, Model: flux-2-klein-9b-fp8, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "d10dd443ee5020e86681586ce4c340b44e4c4fb88beab653d758f072cfa46d2b",
@@ -1835,21 +1906,26 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "grotesque",
-          "pos_prompt_raw": "a breathtaking photo"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "juggernautXL_ragnarokBy.safetensors",
+          "CFG scale": "6.0",
+          "Model": "juggernautXL_ragnarokBy",
           "Sampler": "exponential/res_3s",
+          "Schedule type": "beta57",
+          "Seed": "0",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 16,
+          "Steps": "16",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "a breathtaking photo"
         ],
-        "raw_info": "a breathtaking photo\nNegative prompt: grotesque\nSteps: 16, Sampler: exponential/res_3s, Model: juggernautXL_ragnarokBy.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "a breathtaking photo\nNegative prompt: grotesque\nSteps: 16, Sampler: exponential/res_3s, Schedule type: beta57, CFG scale: 6.0, Seed: 0, Size: 1024x1024, Model: juggernautXL_ragnarokBy, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "0d8c8ca5fd7b160c750546ee55a8345ac07598c531302e0f60df3e2491d55055",
@@ -1861,21 +1937,26 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "",
-          "pos_prompt_raw": "a breathtaking photo"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "z_image_turbo_int8_convrot.safetensors",
+          "CFG scale": "1.0",
+          "Model": "z_image_turbo_int8_convrot",
           "Sampler": "linear/euler",
+          "Schedule type": "beta57",
+          "Seed": "0",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 8,
+          "Steps": "8",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "a breathtaking photo"
         ],
-        "raw_info": "a breathtaking photo\nNegative prompt: \nSteps: 8, Sampler: linear/euler, Model: z_image_turbo_int8_convrot.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "a breathtaking photo\nSteps: 8, Sampler: linear/euler, Schedule type: beta57, CFG scale: 1.0, Seed: 0, Size: 1024x1024, Model: z_image_turbo_int8_convrot, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "49be5382c287d1bb5aa8bfc97ce457c0272331ae5a0fccc7a7916759744f1510",
@@ -1887,21 +1968,26 @@
       "height": 1024,
       "result": {
         "extra": {
-          "neg_prompt_raw": "",
-          "pos_prompt_raw": "a breathtaking photo"
+          "lora": [],
+          "lyco": []
         },
         "meta": {
-          "Model": "z_image_turbo_int8_convrot.safetensors",
+          "CFG scale": "1.0",
+          "Model": "z_image_turbo_int8_convrot",
           "Sampler": "euler",
+          "Schedule type": "simple",
+          "Seed": "0",
+          "Size-1": "1024",
+          "Size-2": "1024",
           "Source Identifier": "ComfyUI",
-          "Steps": 8,
+          "Steps": "8",
           "final_height": 1024,
           "final_width": 1024
         },
         "pos_prompt": [
           "a breathtaking photo"
         ],
-        "raw_info": "a breathtaking photo\nNegative prompt: \nSteps: 8, Sampler: euler, Model: z_image_turbo_int8_convrot.safetensors, Source Identifier: ComfyUI",
+        "raw_info": "a breathtaking photo\nSteps: 8, Sampler: euler, Schedule type: simple, CFG scale: 1.0, Seed: 0, Size: 1024x1024, Model: z_image_turbo_int8_convrot, Source Identifier: ComfyUI",
         "source_identifier": "ComfyUI"
       },
       "sha256": "4a2efb79a12cfd134374e41b6c78fc5f77ea47ee1f57946f65413bdf0a0f8a14",
@@ -2425,7 +2511,7 @@
     }
   },
   "iib": {
-    "commit": "cf3bf083fcc0a48e213fa65ec7f444887173ca20",
+    "commit": "990614566f5ced9726dcd71582f8a2dae9708948",
     "ref": "origin/main",
     "repository": "git@github.com:zanllp/infinite-image-browsing.git",
     "worktree_dirty": false
