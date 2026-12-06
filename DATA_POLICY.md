@@ -8,4 +8,8 @@ Source files are retained unchanged because rewriting can destroy metadata requi
 
 Some fixtures may contain sensitive prompts, adult terminology, or third-party references.
 
-The images in `parser-cases/civitai-workflows/` were generated for this repository with the Basic and Advanced V40 workflows of [ComfyUI Image Workflows](https://civitai.com/models/1386234) by Legendaer (Civitai allows derivatives and use without credit), Illustrious-XL v0.1 and a simple prompt. Their `workflow` chunk holds the author's workflow; apart from the prompt, the checkpoint name, the save paths and a few node titles and detector labels that were emptied, nothing was edited.
+Images in `parser-cases/civitai-workflows/` were generated for this repository with public workflows from Civitai (they allow derivatives and use without credit):
+
+* Basic and Advanced V40 workflows of [ComfyUI Image Workflows](https://civitai.com/models/1386234) by Legendaer, using Illustrious-XL v0.1 and a simple prompt. Their `workflow` chunk holds the author's workflow; apart from the prompt, the checkpoint name, the save paths, and a few node titles and detector labels that were emptied, nothing was edited.
+
+* [Blink's AIO SDXL workflow v6](https://civitai.com/models/1621455), using NoobAI-XL (NAI-XL) V-Pred 1.0 and a simple prompt. Its `workflow` chunk holds the workflow author's graph; apart from the prompt, the checkpoint folder and the save paths, nothing was edited.

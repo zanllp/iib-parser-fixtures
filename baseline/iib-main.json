@@ -4,7 +4,7 @@
     "pillow_avif_plugin": "1.5.2",
     "python": "3.12.16"
   },
-  "fixture_count": 50,
+  "fixture_count": 51,
   "fixtures": {
     "1307001-1girl,kita ikuyo, bocchi the rock!,wat-noobaiXLNAIXL_vPred10Version.png": {
       "bytes": 2665236,
@@ -2104,6 +2104,46 @@
       },
       "sha256": "3c5b74a2efe671867309ff088e190941beed3291b705af0bf6fa00a8dd40cd2c",
       "width": 1024
+    },
+    "parser-cases/civitai-workflows/blink-aio-sdxl-v6.png": {
+      "bytes": 1433574,
+      "format": "PNG",
+      "height": 1152,
+      "result": {
+        "extra": {
+          "civitai_resources": [
+            {
+              "air": "urn:air:sdxl:checkpoint:civitai:833294@1190596",
+              "modelName": "NoobAI-XL (NAI-XL)",
+              "modelVersionId": 1190596,
+              "modelVersionName": "V-Pred-1.0-Version",
+              "type": "checkpoint"
+            }
+          ],
+          "lora": [],
+          "lyco": []
+        },
+        "meta": {
+          "CFG scale": "4.0",
+          "Civitai resources": "[{\"modelName\":\"NoobAI-XL (NAI-XL)\",\"modelVersionName\":\"V-Pred-1.0-Version\",\"modelVersionId\":1190596,\"type\":\"checkpoint\",\"air\":\"urn:air:sdxl:checkpoint:civitai:833294@1190596\"}]",
+          "Clip skip": "2",
+          "Model": "noobai-xl-vpred-v1.0",
+          "Sampler": "euler_ancestral",
+          "Schedule type": "normal",
+          "Seed": "1",
+          "Size-1": "896",
+          "Size-2": "1152",
+          "Source Identifier": "ComfyUI",
+          "Steps": "28",
+          "final_height": 1152,
+          "final_width": 896
+        },
+        "pos_prompt": [],
+        "raw_info": "Steps: 28, Sampler: euler_ancestral, Schedule type: normal, CFG scale: 4.0, Seed: 1, Size: 896x1152, Model: noobai-xl-vpred-v1.0, Clip skip: 2, Civitai resources: \"[{\\\"modelName\\\":\\\"NoobAI-XL (NAI-XL)\\\",\\\"modelVersionName\\\":\\\"V-Pred-1.0-Version\\\",\\\"modelVersionId\\\":1190596,\\\"type\\\":\\\"checkpoint\\\",\\\"air\\\":\\\"urn:air:sdxl:checkpoint:civitai:833294@1190596\\\"}]\", Source Identifier: ComfyUI",
+        "source_identifier": "ComfyUI"
+      },
+      "sha256": "5a338b5a38b086a756259d60125cf1de4ae5c3e0e703fb2953d06c565a76bf4d",
+      "width": 896
     },
     "parser-cases/civitai-workflows/legendaer-advanced-v40.png": {
       "bytes": 2677952,
