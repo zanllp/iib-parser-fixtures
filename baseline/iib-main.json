@@ -2,7 +2,7 @@
   "environment": {
     "pillow": "12.1.0",
     "pillow_avif_plugin": "1.5.2",
-    "python": "3.12.4"
+    "python": "3.12.16"
   },
   "fixture_count": 50,
   "fixtures": {
@@ -2619,9 +2619,9 @@
     }
   },
   "iib": {
-    "commit": "990614566f5ced9726dcd71582f8a2dae9708948",
+    "commit": "b7ea2a87a9fc9928c2854b79d1903ca0fbd2cf42",
     "ref": "origin/main",
-    "repository": "git@github.com:zanllp/infinite-image-browsing.git",
+    "repository": "https://github.com/zanllp/infinite-image-browsing.git",
     "worktree_dirty": false
   },
   "parser_options": {
