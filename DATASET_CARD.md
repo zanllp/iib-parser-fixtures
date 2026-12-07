@@ -6,9 +6,9 @@ Regression fixtures for Infinite Image Browsing metadata parsing.
 
 ## Contents
 
-- 50 images under `fixtures/images/`
-- PNG: 25, JPEG: 14, WebP: 6, AVIF: 5
-- 48 unique image binaries; two duplicate pairs preserve distinct original paths
+- 51 images under `fixtures/images/`
+- PNG: 26, JPEG: 14, WebP: 6, AVIF: 5
+- 49 unique image binaries; two duplicate pairs preserve distinct original paths
 - Two `.txt` generation-info sidecars
 - `test-error/log.html`, required by IIB's `FooocusParser`
 
@@ -16,7 +16,7 @@ Regression fixtures for Infinite Image Browsing metadata parsing.
 
 | Source | Fixtures |
 | --- | ---: |
-| ComfyUI | 21 |
+| ComfyUI | 22 |
 | Stable Diffusion WebUI | 17 |
 | StableSwarmUI | 4 |
 | Fooocus | 2 |
@@ -34,6 +34,7 @@ Regression fixtures for Infinite Image Browsing metadata parsing.
 - Postprocess-only metadata
 - Z-Image-Turbo API metadata
 - Large ComfyUI workflows from Civitai (`parser-cases/civitai-workflows/`): Legendaer's "ComfyUI Image Workflows" V40, Basic (hires fix, detailer pipes, wildcards, Power Lora Loader) and Advanced (Image Saver with LoRA Manager, detailer pipes, switches; PNG with an A1111 `parameters` chunk next to the graph)
+- Blink's AIO SDXL workflow v6 (Civitai 1621455) (`parser-cases/civitai-workflows/`): `Ryuu_TokenCountTextBox` nodes act as unknown text nodes feeding a `StringConcatenate`, so graphwalk extracts no prompt from them; PNG with an A1111 `parameters` chunk next to the graph
 
 Existing coverage includes ComfyUI workflows, custom samplers, Image Saver, wildcard nodes, Fooocus HTML logs, LoRA extraction, PNG text chunks, EXIF/XMP, WebP, and AVIF.
 
